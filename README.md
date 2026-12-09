@@ -4,6 +4,15 @@ A stage-by-stage guide to AI engineering. For almost every topic there is one vi
 
 ![The 10 stages and every topic](assets/roadmap.png)
 
+<!--stats-->Topics: 103. With a video, an article and a project: 99. Last checked: December 2026.<!--/stats-->
+
+## Start here
+
+- New to AI engineering: begin at stage 1 and go in order.
+- Already write Python: start at stage 2, then jump to the stage you need.
+- Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
+- Found a bad link or have a better one: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## The 10 stages
 
 | # | Stage | What it covers |
@@ -28,8 +37,6 @@ A stage-by-stage guide to AI engineering. For almost every topic there is one vi
 The videos and articles are a starting point for the basics, not a full course. Each link goes to its original author.
 
 This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is linked. See [SOURCES.md](SOURCES.md) for where the topics and links come from.
-
-Last updated: December 2026.
 
 ## License
 
