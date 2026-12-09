@@ -1,0 +1,17 @@
+name: Factual error
+description: Something in this repo is wrong, such as a licence, a credit or a claim.
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: File or page
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is the correct fact?
+      description: A source link helps.
+    validations:
+      required: true

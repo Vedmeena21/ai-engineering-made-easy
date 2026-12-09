@@ -1,0 +1,24 @@
+name: Broken or outdated link
+description: A link in a stage page is dead, moved or no longer good.
+labels: ["link"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which stage and topic?
+      placeholder: "Stage 5, LangGraph"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: The link
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Dead, moved, out of date, wrong topic, or something else.
+    validations:
+      required: true
