@@ -1,4 +1,4 @@
-# AI Engineering made Simple
+# AI Engineering made Easy
 
 A stage-by-stage guide to AI engineering. For almost every topic there is one video to watch, one article to read and one project to build from. A dash means no good one was found yet.
 
