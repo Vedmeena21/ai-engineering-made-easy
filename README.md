@@ -27,7 +27,7 @@ A stage-by-stage guide to AI engineering. For almost every topic there is one vi
 
 The videos and articles are a starting point for the basics, not a full course. Each link goes to its original author.
 
-This is an independent project and is not affiliated with any other course or repository. See [SOURCES.md](SOURCES.md) for where the topics and links come from.
+This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is linked. See [SOURCES.md](SOURCES.md) for where the topics and links come from.
 
 Last updated: December 2026.
 

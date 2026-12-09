@@ -18,7 +18,7 @@ The stages and topics were put together by the author. While planning, these pub
 
 ## Links in the stage pages
 
-Videos, articles and project repos in the stage pages are linked, not copied. Each project keeps its own licence. If you reuse code from one of them, follow that project's licence.
+Videos, articles and project repos in the stage pages are linked, not copied. Each project keeps its own licence. If you reuse code from one of them, follow that project's licence. Some linked projects publish no licence, so check before reusing any of their code.
 
 ## Corrections
 
