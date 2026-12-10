@@ -27,4 +27,8 @@ Open an issue with the form that fits: broken link, suggest a resource, or factu
 
 ## Pull requests
 
-Keep one change per pull request, run `python3 scripts/stats.py --check`, and tick the checklist in the template. Every pull request is reviewed by the owner.
+Keep one change per pull request, run `python3 scripts/stats.py --check`, and tick the checklist in the template. A pull request may only change README.md, CHANGELOG.md, SOURCES.md and the stage pages; a check fails anything else.
+
+## How suggestions are reviewed
+
+Anyone can suggest. Nothing changes in the guide until the owner has checked it against the rules above and said yes, and nothing is merged automatically. Some suggestions are declined, with a short reason. See the [code of conduct](CODE_OF_CONDUCT.md) and the [security note](SECURITY.md).

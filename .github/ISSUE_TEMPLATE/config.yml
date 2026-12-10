@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: What gets in and how suggestions are reviewed
+    url: https://github.com/Vedmeena21/ai-engineering-made-easy/blob/main/CONTRIBUTING.md
+    about: Read this first. Nothing changes in the guide until the owner has reviewed it.
