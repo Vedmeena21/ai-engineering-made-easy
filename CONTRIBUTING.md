@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is a list of links. It holds no lessons, so a contribution is a better link or a fix.
+This repo is a growing library. The roadmap, project ideas and notes are the owner's own work. The stage tables link to videos, articles and projects by other authors, so a contribution to the tables is a better link or a fix.
 
 ## What gets in
 

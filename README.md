@@ -2,7 +2,7 @@
 
 ![AI Engineering made Easy: a free, growing library](assets/banner.png)
 
-A free, growing library for learning AI engineering. Every entry points to someone else's work: a video to watch, an article to read, a project to build from. New tracks and topics are added over time. The roadmap below is the first track, not the whole repo.
+A free, growing library for learning AI engineering. It holds our own roadmap, project ideas and short notes, with a video to watch, an article to read and a project to build from for almost every topic. New tracks and topics are added over time. The roadmap below is the first track, not the whole repo.
 
 **Track 1, the roadmap: every topic on one page**
 
