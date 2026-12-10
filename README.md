@@ -1,14 +1,18 @@
 # AI Engineering made Easy
 
-A stage-by-stage guide to AI engineering. For almost every topic there is one video to watch, one article to read and one project to build from. A dash means no good one was found yet.
+![AI Engineering made Easy: a free, growing library](assets/banner.png)
 
-![The 10 stages and every topic](assets/roadmap.png)
+A free, growing library for learning AI engineering. Every entry points to someone else's work: a video to watch, an article to read, a project to build from. New tracks and topics are added over time. The roadmap below is the first track, not the whole repo.
 
-<!--stats-->Topics: 103. With a video, an article and a project: 99. Last checked: December 2026.<!--/stats-->
+**Track 1, the roadmap: every topic on one page**
+
+![Every stage and every topic](assets/roadmap.png)
+
+<!--stats-->Topics: 103. With a video, an article and a project: 98. Last checked: December 2026.<!--/stats-->
 
 ## Start here
 
-- New to AI engineering: begin at stage 1 and go in order.
+- New to AI engineering: begin with the roadmap at stage 1 and go in order.
 - Already write Python: start at stage 2, then jump to the stage you need.
 - Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
 - Found a bad link or have a better one: see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -28,7 +32,7 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | Check that an agent works | [Evaluate](stages/stage-09-monitoring-and-evaluation/README.md#evaluate) · [Observe](stages/stage-09-monitoring-and-evaluation/README.md#observe) |
 | Keep an agent safe | [Protect](stages/stage-10-security-and-governance/README.md#protect) · [Control](stages/stage-10-security-and-governance/README.md#control) · [Harness](stages/stage-05-agent-frameworks-and-harness/README.md#harness) |
 
-## The 10 stages
+## Track 1: the roadmap, from first prompt to production
 
 | # | Stage | What it covers |
 |---|---|---|
