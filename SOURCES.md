@@ -1,6 +1,6 @@
 # Sources
 
-This repo is original work. Lessons are written from notes in plain words, and no text or code is copied from any source. Each lesson credits what it learned from.
+This repo is original work. Lessons are written from an understanding built across many sources, with new wording, examples and code. No text or code is copied from any source.
 
 ## Where the topics come from
 
@@ -18,7 +18,7 @@ The stages and topics were put together by the author. While planning, these pub
 
 ## Credits in lessons
 
-Each lesson ends by naming the sources it learned from, with a link and a note on what idea was taken. No text or code is copied from a source. Where a source states no licence, it is read only.
+Many sources are studied for each lesson. A lesson names a source only where it uses one of that source's specific figures, results, definitions or ideas, with a link and a note on what was taken. No text or code is copied. Where a source states no licence, it is read only.
 
 ## Corrections
 

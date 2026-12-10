@@ -51,9 +51,9 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 
 ## How lessons are written
 
-Each lesson covers one topic. Before writing it, the owner's agents read several independent sources, at least one of them primary (official documentation, a specification or a paper). The lesson is written from notes, in plain words, and ends by naming the sources it learned from. Every code file is written for this repo and run before the lesson goes up. The owner reads and approves each lesson before it is published.
+A lesson starts with studying many sources on one topic: official documentation, papers, articles, lectures and videos. The understanding that comes out of them is written down first, organised by concept. The lesson is then written from that understanding alone, with new examples and new code that is run before the lesson is published. Nothing is copied from a source. A source is named only where the lesson uses one of its specific figures, results or ideas. The owner reads and approves each lesson before it goes up.
 
-This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work the lessons will credit. See [SOURCES.md](SOURCES.md) for where the topics come from.
+This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is studied for the lessons. See [SOURCES.md](SOURCES.md) for where the topics come from.
 
 ## License
 
