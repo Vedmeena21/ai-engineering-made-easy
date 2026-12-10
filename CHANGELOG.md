@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- Published the third lesson, Self-Reflection Loops, with code that runs without an API key and 19 tests.
 - Published the second lesson, Goal Decomposition, with code that runs without an API key and six tests.
 - Published the first lesson, What are AI Agents?, with code that runs without an API key and six tests.
 

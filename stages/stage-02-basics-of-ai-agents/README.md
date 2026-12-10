@@ -20,7 +20,7 @@ Each topic below gets a lesson. A lesson is linked here once it is written and a
 | Goal Decomposition | [Read the lesson](lessons/goal-decomposition/README.md) |
 | Task Planning Algorithms | Planned |
 | Multi-Agent Collaboration | Planned |
-| Self-Reflection Loops | Planned |
+| Self-Reflection Loops | [Read the lesson](lessons/self-reflection-loops/README.md) |
 
 ## Protocols
 

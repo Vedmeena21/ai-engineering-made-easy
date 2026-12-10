@@ -9,4 +9,4 @@ python3 -B decompose.py
 python3 -B -m unittest
 ```
 
-The demo shows a plan rejected for a missing dependency, a one-step plan that fails its check next to a branched one, a re-plan for a missing currency rate, items that are ready at the same time, and a resume from a progress file. The progress file is written to a temporary folder and removed afterwards.
+The demo shows a plan rejected for a missing dependency, a plan with one big step that fails its check next to a branched one, a re-plan for a missing currency rate, items that are ready at the same time, and a resume from a progress file. The progress file is written to a temporary folder and removed afterwards.
