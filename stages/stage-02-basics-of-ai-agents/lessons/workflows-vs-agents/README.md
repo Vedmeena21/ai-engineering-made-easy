@@ -84,7 +84,7 @@ Each study here is narrow, and none settles the question.
 
 **A case where the agent version scored higher.** A 2025 company paper, listed on arXiv as a NeurIPS 2025 workshop paper, compared a fixed expert script with an agentic version (the model chooses its next actions) for repairing syntax in translated hardware code, over 42 functions. A testbench is code that exercises the hardware design to test it. With a 30B (30 billion parameter) model, 72.1% reached the testbench with the script and 95.3% with the agentic version, and final success was 33.5% against 42.1%. With a 235B model, final success was 53.5% against 55.8%, and a non-agentic variant with retrieval (looked-up reference text added to the prompt) did best at 58.1%. The same variant was worst at 30B, at 19.5% against 33.5% and 42.1%. The authors say its 2.3 point lead at 235B may be run-to-run variance. It is one narrow domain with no cost or delay comparison.
 
-**Cost beside accuracy.** Kapoor et al. (2024) report mean accuracy and mean total cost over five runs on the 164 HumanEval programming tasks, at April 2024 prices:
+**Cost beside accuracy.** Kapoor et al. (2024) report mean accuracy and mean total cost over five runs on the 164 HumanEval programming tasks, at April 2024 prices. Selected rows:
 
 | Setup | Accuracy | Total cost |
 |---|---|---|
