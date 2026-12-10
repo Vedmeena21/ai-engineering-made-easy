@@ -6,18 +6,18 @@ Usage: python3 scripts/stats.py            (rewrite README)
 import glob, re, sys, datetime
 
 rows = 0
-complete = 0
+written = 0
 for path in sorted(glob.glob("stages/*/README.md")):
     for line in open(path, encoding="utf-8"):
         if not line.startswith("| ") or line.startswith("| Topic") or line.startswith("|---"):
             continue
         cells = re.split(r"(?<!\\)\|", line.rstrip("\n"))
         rows += 1
-        if all(c.strip() not in ("", "—") for c in cells[2:5]):
-            complete += 1
+        if re.search(r"\]\(", cells[2]):
+            written += 1
 
 today = datetime.date.today().strftime("%B %Y")
-stats = f"Topics: {rows}. With a video, an article and a project: {complete}. Last checked: {today}."
+stats = f"Topics: {rows}. Lessons written: {written}. Last checked: {today}."
 text = open("README.md", encoding="utf-8").read()
 new = re.sub(r"<!--stats-->.*?<!--/stats-->", f"<!--stats-->{stats}<!--/stats-->", text, flags=re.S)
 if "--check" in sys.argv:

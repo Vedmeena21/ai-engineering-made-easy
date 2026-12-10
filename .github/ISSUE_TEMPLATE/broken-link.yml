@@ -1,5 +1,5 @@
 name: Broken or outdated link
-description: A link in a stage page is dead, moved or no longer good.
+description: A link in a lesson is dead, moved or no longer good.
 labels: ["link"]
 body:
   - type: input

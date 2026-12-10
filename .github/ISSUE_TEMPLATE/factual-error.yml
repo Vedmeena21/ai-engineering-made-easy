@@ -1,5 +1,5 @@
-name: Factual error
-description: Something in this repo is wrong, such as a licence, a credit or a claim.
+name: Mistake in a lesson or the roadmap
+description: Something in this repo is wrong, such as a claim, a credit, a licence or a topic.
 labels: ["correction"]
 body:
   - type: input

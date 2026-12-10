@@ -1,6 +1,6 @@
 # Sources
 
-This repo is original work. It links to other people's videos, articles and projects and does not copy their text or code. Every link goes to its original author.
+This repo is original work. Lessons are written from notes in plain words, and no text or code is copied from any source. Each lesson credits what it learned from.
 
 ## Where the topics come from
 
@@ -16,14 +16,9 @@ The stages and topics were put together by the author. While planning, these pub
 - [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) (Anthropic)
 - [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps) (Anthropic)
 
-## Links in the stage pages
+## Credits in lessons
 
-Videos, articles and project repos in the stage pages are linked, not copied. Each project keeps its own licence. If you reuse code from one of them, follow that project's licence. Some linked projects publish no licence, so check before reusing any of their code.
-
-Licence notes for linked material (we link only and copy nothing):
-- NirDiamant/RAG_Techniques publishes a custom non-commercial licence. It is linked once for the query transformations notebook. Do not reuse its code in a commercial project.
-- Courses and books linked under "After the basics" (CS50, The Missing Semester, Automate the Boring Stuff) carry CC BY-NC-SA terms. Follow them if you reuse anything.
-- Some linked repos publish no licence. They are linked for reading only.
+Each lesson ends by naming the sources it learned from, with a link and a note on what idea was taken. No text or code is copied from a source. Where a source states no licence, it is read only.
 
 ## Corrections
 

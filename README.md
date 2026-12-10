@@ -4,20 +4,20 @@
 
 Lessons on AI engineering by Ved Prakash Meena are being written here. Each one will take a single topic, read what several good sources say about it, and explain it again in plain words, with working code written and tested for this repo. Every lesson will end with the sources it learned from, so you can go deeper.
 
-**Where this stands.** The roadmap below is the map, and it is published. Each stage page also has a reading guide: a video, an article and a project for almost every topic. No lesson is published yet. They are being written one topic at a time, and a lesson is listed here only once it exists.
+**Where this stands.** The roadmap below is the map, and it is published. Each stage page lists its topics, and a lesson is linked there once it is written. No lesson is published yet. They are being written one topic at a time, and a lesson is listed here only once it exists.
 
 **The roadmap: every topic on one page**
 
 ![Every stage and every topic](assets/roadmap.png)
 
-<!--stats-->Topics: 103. With a video, an article and a project: 99. Last checked: December 2026.<!--/stats-->
+<!--stats-->Topics: 103. Lessons written: 0. Last checked: December 2026.<!--/stats-->
 
 ## Start here
 
-- New to AI engineering: begin with the roadmap at stage 1 and go in order.
+- New to AI engineering: the roadmap runs from stage 1 up, and the lessons follow the same order.
 - Already write Python: start at stage 2, then jump to the stage you need.
 - Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
-- Found a bad link or have a better one: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Found a mistake or want a topic added: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Pick by goal
 
@@ -34,7 +34,7 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | Check that an agent works | [Evaluate](stages/stage-09-monitoring-and-evaluation/README.md#evaluate) · [Observe](stages/stage-09-monitoring-and-evaluation/README.md#observe) |
 | Keep an agent safe | [Protect](stages/stage-10-security-and-governance/README.md#protect) · [Control](stages/stage-10-security-and-governance/README.md#control) · [Harness](stages/stage-05-agent-frameworks-and-harness/README.md#harness) |
 
-## The roadmap and reading guide
+## The roadmap
 
 | # | Stage | What it covers |
 |---|---|---|
@@ -49,15 +49,11 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | 9 | [Monitoring and evaluation](stages/stage-09-monitoring-and-evaluation/README.md) | Measure whether the agent works, then watch it in production. |
 | 10 | [Security and governance](stages/stage-10-security-and-governance/README.md) | Keep the agent from being tricked, leaking data or doing too much. |
 
-## How to use it
+## How lessons are written
 
-1. Go in order, stage 1 to stage 10.
-2. In each stage, watch the video first, read the article second, then open the project and run it.
-3. Skip what you already know. Every topic stands on its own.
+Each lesson covers one topic. Before writing it, the owner's agents read several independent sources, at least one of them primary (official documentation, a specification or a paper). The lesson is written from notes, in plain words, and ends by naming the sources it learned from. Every code file is written for this repo and run before the lesson goes up. The owner reads and approves each lesson before it is published.
 
-The videos and articles are a starting point for the basics, not a full course. Each link goes to its original author.
-
-This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is linked. See [SOURCES.md](SOURCES.md) for where the topics and links come from.
+This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work the lessons will credit. See [SOURCES.md](SOURCES.md) for where the topics come from.
 
 ## License
 

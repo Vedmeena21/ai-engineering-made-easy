@@ -4,7 +4,7 @@
 
 ## Checklist
 
-- [ ] Every new link opens and matches its topic
-- [ ] I did not copy text or code from any resource, I only linked it
-- [ ] If a project is linked, its licence is correct
-- [ ] I credited any source I used for ideas in SOURCES.md
+- [ ] I changed only README.md, CHANGELOG.md, SOURCES.md or a stage page
+- [ ] I did not copy text or code from any source
+- [ ] Any link I added opens and matches its topic
+- [ ] I credited any source I used in SOURCES.md

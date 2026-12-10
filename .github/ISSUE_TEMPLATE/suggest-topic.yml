@@ -1,0 +1,23 @@
+name: Suggest a topic
+description: Suggest a topic that is missing from the roadmap.
+labels: ["suggestion"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which stage does it belong to?
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: The topic
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong on the roadmap?
+      description: Say how it is used in real AI engineering work today. Please do not paste text or code from another source.
+    validations:
+      required: true

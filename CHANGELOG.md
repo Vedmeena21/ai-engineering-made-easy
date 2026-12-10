@@ -4,6 +4,8 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- Reshaped the stage pages around lessons. Each topic now shows a lesson status instead of links to videos, articles and projects. The stats line counts lessons written. No lesson is published yet.
+
 - Added a short "After the basics" list to each stage page, with free next steps one level deeper than the tables.
 - Added one project idea per stage, written for this guide.
 - Replaced eleven links that were old, thin or no longer maintained, including the reflection, text splitting, tool design and error analysis rows.
