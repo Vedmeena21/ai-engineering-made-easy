@@ -9,7 +9,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | What are AI Agents? | [Read the lesson](lessons/what-are-ai-agents/README.md) |
-| Workflows vs Agents | — |
+| Workflows vs Agents | [Read the lesson](lessons/workflows-vs-agents/README.md) |
 | Autonomous vs Semi-Autonomous Agents | — |
 | Agent Architectures (ReAct, Plan-and-Execute) | — |
 
