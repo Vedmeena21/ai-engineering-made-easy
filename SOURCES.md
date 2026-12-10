@@ -20,6 +20,11 @@ The stages and topics were put together by the author. While planning, these pub
 
 Videos, articles and project repos in the stage pages are linked, not copied. Each project keeps its own licence. If you reuse code from one of them, follow that project's licence. Some linked projects publish no licence, so check before reusing any of their code.
 
+Licence notes for linked material (we link only and copy nothing):
+- NirDiamant/RAG_Techniques publishes a custom non-commercial licence. It is linked once for the query transformations notebook. Do not reuse its code in a commercial project.
+- Courses and books linked under "After the basics" (CS50, The Missing Semester, Automate the Boring Stuff) carry CC BY-NC-SA terms. Follow them if you reuse anything.
+- Some linked repos publish no licence. They are linked for reading only.
+
 ## Corrections
 
 If a link is wrong or a credit is missing, open an issue and it will be fixed.
