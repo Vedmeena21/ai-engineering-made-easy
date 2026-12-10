@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   scope:
-    # The owner and Dependabot may change anything; every other pull request may only touch the guide pages.
+    # The maintainer and Dependabot may change anything; every other pull request may only touch the guide pages.
     if: github.actor != 'Vedmeena21' && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:

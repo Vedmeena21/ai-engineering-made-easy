@@ -1,8 +1,8 @@
 # AI Engineering made Easy
 
-![AI Engineering made Easy: lessons on AI engineering by Ved Prakash Meena](assets/banner.png)
+![AI Engineering made Easy: lessons on AI engineering](assets/banner.png)
 
-Lessons on AI engineering by Ved Prakash Meena are being written here. Each one will take a single topic, read what several good sources say about it, and explain it again in plain words, with working code written and tested for this repo. Every lesson will end with the sources it learned from, so you can go deeper.
+Free lessons on AI engineering are being written here, one topic at a time. Each lesson will explain the idea in plain words, show it in small code that has been run and tested, and point out where it goes wrong. Every lesson will end with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
 
 **Where this stands.** The roadmap below is the map, and it is published. Each stage page lists its topics, and a lesson is linked there once it is written. No lesson is published yet. They are being written one topic at a time, and a lesson is listed here only once it exists.
 
@@ -51,7 +51,7 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 
 ## How lessons are written
 
-A lesson starts with studying many sources on one topic: official documentation, papers, articles, lectures and videos. The understanding that comes out of them is written down first, organised by concept. The lesson is then written from that understanding alone, with new examples and new code that is run before the lesson is published. Nothing is copied from a source. A source is named only where the lesson uses one of its specific figures, results or ideas. The owner reads and approves each lesson before it goes up.
+A lesson starts with studying many sources on one topic: official documentation, papers, articles, lectures and videos. The understanding that comes out of them is written down first, organised by concept. The lesson is then written from that understanding alone, with new examples and new code that is run before the lesson is published. Nothing is copied from a source. A source is named only where the lesson uses one of its specific figures, results or ideas. Each lesson is checked before it is published.
 
 This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is studied for the lessons. See [SOURCES.md](SOURCES.md) for where the topics come from.
 

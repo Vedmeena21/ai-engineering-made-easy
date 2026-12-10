@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is where the owner is writing lessons on AI engineering. None are published yet. The lessons are written by the owner and will not be open for outside edits, so a contribution is a suggestion, and the owner decides what to do with it.
+This repo is where lessons on AI engineering are being written. None are published yet. The lessons are maintained in one place and are not open for outside edits, so a contribution here is a suggestion, and the maintainer decides what to do with it.
 
 ## What helps
 
@@ -24,4 +24,4 @@ Keep one change per pull request and run `python3 scripts/stats.py --check`. A p
 
 ## How suggestions are reviewed
 
-Anyone can suggest. Nothing changes until the owner has checked it and said yes, and nothing is merged automatically. Some suggestions are declined, with a short reason. See the [code of conduct](CODE_OF_CONDUCT.md) and the [security note](SECURITY.md).
+Anyone can suggest. Nothing changes until the maintainer has checked it and said yes, and nothing is merged automatically. Some suggestions are declined, with a short reason. See the [code of conduct](CODE_OF_CONDUCT.md) and the [security note](SECURITY.md).
