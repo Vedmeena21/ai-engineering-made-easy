@@ -10,4 +10,4 @@ What matters here:
 
 For a link that has gone bad or unsafe, open an issue with the broken link form. For anything that should not be public, such as a secret or a personal detail, do not post it in an issue. Message the owner through the profile at https://github.com/Vedmeena21 and say only that you have something to report.
 
-We fix reports as soon as the owner has checked them, and we remove the bad link first.
+Reports are fixed as soon as the owner has checked them, and a bad link is removed first.

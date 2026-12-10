@@ -12,7 +12,7 @@ This repo is where the owner is writing lessons on AI engineering. None are publ
 
 Open an issue with the form that fits: suggest a topic, report a mistake, or broken link. Say which stage and topic. Please do not paste text or code from another source into an issue.
 
-## What we do not accept
+## What is not accepted
 
 - Copied text, code, quizzes or lesson templates from anywhere.
 - Promotion, courses for sale, or lists of your own channel.

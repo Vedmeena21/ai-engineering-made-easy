@@ -1,6 +1,6 @@
 # Code of conduct
 
-This is a small, free guide. We want it to stay useful and friendly.
+This is a small, free guide. The aim is for it to stay useful and friendly.
 
 - Be kind and stay on topic. Argue about the links, not about people.
 - No harassment, insults or personal attacks, in issues or pull requests.
