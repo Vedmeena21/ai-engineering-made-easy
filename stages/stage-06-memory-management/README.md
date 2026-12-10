@@ -2,25 +2,25 @@
 
 How an agent remembers: short-term, long-term, and where the data lives.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Memory Types
 
 | Topic | Lesson |
 |---|---|
-| Short-Term (Sessions & State) | Planned |
-| Long-Term | Planned |
-| Episodic | Planned |
-| Context Compression | Planned |
+| Short-Term (Sessions & State) | — |
+| Long-Term | — |
+| Episodic | — |
+| Context Compression | — |
 
 ## Vector Stores
 
 | Topic | Lesson |
 |---|---|
-| Pinecone | Planned |
-| Qdrant | Planned |
-| Chroma | Planned |
-| pgvector | Planned |
+| Pinecone | — |
+| Qdrant | — |
+| Chroma | — |
+| pgvector | — |
 
 ## A project to build
 

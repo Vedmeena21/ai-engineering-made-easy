@@ -2,25 +2,25 @@
 
 Give a model tools it can call, then let it run code and browse.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Tools
 
 | Topic | Lesson |
 |---|---|
-| Tool Design & Schemas | Planned |
-| External API Calling | Planned |
-| MCP Servers | Planned |
-| File Reader / Writer | Planned |
+| Tool Design & Schemas | — |
+| External API Calling | — |
+| MCP Servers | — |
+| File Reader / Writer | — |
 
 ## Run & Browse
 
 | Topic | Lesson |
 |---|---|
-| Code Execution (Sandboxed) | Planned |
-| Search & Retrieval | Planned |
-| Computer Use | Planned |
-| Web Browsing | Planned |
+| Code Execution (Sandboxed) | — |
+| Search & Retrieval | — |
+| Computer Use | — |
+| Web Browsing | — |
 
 ## A project to build
 

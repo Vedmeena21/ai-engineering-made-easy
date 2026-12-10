@@ -2,26 +2,26 @@
 
 Give an agent your own documents and get useful answers back.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## RAG Basics
 
 | Topic | Lesson |
 |---|---|
-| RAG | Planned |
-| Embedding Models | Planned |
-| Document Loaders | Planned |
-| Text Splitters (Chunking) | Planned |
+| RAG | — |
+| Embedding Models | — |
+| Document Loaders | — |
+| Text Splitters (Chunking) | — |
 
 ## Better Retrieval
 
 | Topic | Lesson |
 |---|---|
-| Query Refinement | Planned |
-| Hybrid Search | Planned |
-| Reranking | Planned |
-| Agentic RAG | Planned |
-| GraphRAG | Planned |
+| Query Refinement | — |
+| Hybrid Search | — |
+| Reranking | — |
+| Agentic RAG | — |
+| GraphRAG | — |
 
 ## A project to build
 

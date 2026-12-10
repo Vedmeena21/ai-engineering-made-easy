@@ -2,15 +2,15 @@
 
 ![AI Engineering made Easy: lessons on AI engineering](assets/banner.png)
 
-Free lessons on AI engineering are being written here, one topic at a time. Each lesson will explain the idea in plain words, show it in small code that has been run and tested, and point out where it goes wrong. Every lesson will end with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
+Free lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. It ends with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
 
-**Where this stands.** The roadmap below is the map, and it is published. Each stage page lists its topics, and a lesson is linked there once it is written. Published so far: [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md), [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md), [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) and [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md). The rest are being written one topic at a time, and a lesson is listed here only once it exists.
+**Read the lessons:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md), [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md), [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) and [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md). Each stage page lists its topics, with a link beside every topic that has a lesson.
 
 **The roadmap: every topic on one page**
 
 ![Every stage and every topic](assets/roadmap.png)
 
-<!--stats-->Topics: 103. Lessons written: 4. Last checked: December 2026.<!--/stats-->
+<!--stats-->Topics: 103. Lessons: 4. Last checked: December 2026.<!--/stats-->
 
 ## Start here
 

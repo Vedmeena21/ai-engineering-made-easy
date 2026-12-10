@@ -2,28 +2,28 @@
 
 Pick a model and call it through an API.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Models
 
 | Topic | Lesson |
 |---|---|
-| OpenAI (GPT) | Planned |
-| Claude | Planned |
-| Gemini | Planned |
-| Reasoning Models | Planned |
-| Open Source (Llama, DeepSeek, Qwen) | Planned |
+| OpenAI (GPT) | — |
+| Claude | — |
+| Gemini | — |
+| Reasoning Models | — |
+| Open Source (Llama, DeepSeek, Qwen) | — |
 
 ## API Skills
 
 | Topic | Lesson |
 |---|---|
-| Authentication | Planned |
-| Rate Limiting | Planned |
-| Tool Calling | Planned |
-| Structured Outputs | Planned |
-| Streaming | Planned |
-| Prompt Caching | Planned |
+| Authentication | — |
+| Rate Limiting | — |
+| Tool Calling | — |
+| Structured Outputs | — |
+| Streaming | — |
+| Prompt Caching | — |
 
 ## A project to build
 

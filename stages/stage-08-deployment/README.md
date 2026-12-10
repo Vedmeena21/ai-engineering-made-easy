@@ -2,24 +2,24 @@
 
 Serve, package and ship an agent.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Serve
 
 | Topic | Lesson |
 |---|---|
-| API Deployment | Planned |
-| Serverless (Cloud Run) | Planned |
-| FastAPI / Streamlit / Gradio | Planned |
-| Agent Hosting (Modal, Replit) | Planned |
+| API Deployment | — |
+| Serverless (Cloud Run) | — |
+| FastAPI / Streamlit / Gradio | — |
+| Agent Hosting (Modal, Replit) | — |
 
 ## Package & Ship
 
 | Topic | Lesson |
 |---|---|
-| Docker | Planned |
-| Kubernetes | Planned |
-| CI / CD | Planned |
+| Docker | — |
+| Kubernetes | — |
+| CI / CD | — |
 
 ## A project to build
 

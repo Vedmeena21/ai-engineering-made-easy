@@ -2,26 +2,26 @@
 
 Keep the agent from being tricked, leaking data or doing too much.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Protect
 
 | Topic | Lesson |
 |---|---|
-| Prompt Injection Protection | Planned |
-| API Key Management | Planned |
-| User Authentication | Planned |
-| RBAC | Planned |
+| Prompt Injection Protection | — |
+| API Key Management | — |
+| User Authentication | — |
+| RBAC | — |
 
 ## Control
 
 | Topic | Lesson |
 |---|---|
-| Least-Privilege Tools | Planned |
-| Output Filtering | Planned |
-| Sandboxing | Planned |
-| Red Team Testing | Planned |
-| Data Privacy | Planned |
+| Least-Privilege Tools | — |
+| Output Filtering | — |
+| Sandboxing | — |
+| Red Team Testing | — |
+| Data Privacy | — |
 
 ## A project to build
 

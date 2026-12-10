@@ -17,7 +17,7 @@ for path in sorted(glob.glob("stages/*/README.md")):
             written += 1
 
 today = datetime.date.today().strftime("%B %Y")
-stats = f"Topics: {rows}. Lessons written: {written}. Last checked: {today}."
+stats = f"Topics: {rows}. Lessons: {written}. Last checked: {today}."
 text = open("README.md", encoding="utf-8").read()
 new = re.sub(r"<!--stats-->.*?<!--/stats-->", f"<!--stats-->{stats}<!--/stats-->", text, flags=re.S)
 if "--check" in sys.argv:

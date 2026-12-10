@@ -2,34 +2,34 @@
 
 The code and the prompts every later stage builds on.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Programming Languages
 
 | Topic | Lesson |
 |---|---|
-| Python | Planned |
-| TypeScript | Planned |
-| SQL | Planned |
-| Shell / Bash | Planned |
+| Python | — |
+| TypeScript | — |
+| SQL | — |
+| Shell / Bash | — |
 
 ## Scripting & Automation
 
 | Topic | Lesson |
 |---|---|
-| API Requests (HTTP / JSON) | Planned |
-| File Handling | Planned |
-| Async Programming | Planned |
+| API Requests (HTTP / JSON) | — |
+| File Handling | — |
+| Async Programming | — |
 
 ## Prompting Concepts
 
 | Topic | Lesson |
 |---|---|
-| Prompt Engineering | Planned |
-| Context Engineering | Planned |
-| Structured Output | Planned |
-| System Prompt Design | Planned |
-| Self-Critique & Retry Loops | Planned |
+| Prompt Engineering | — |
+| Context Engineering | — |
+| Structured Output | — |
+| System Prompt Design | — |
+| Self-Critique & Retry Loops | — |
 
 ## A project to build
 

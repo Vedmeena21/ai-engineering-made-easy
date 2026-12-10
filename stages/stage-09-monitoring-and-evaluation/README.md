@@ -2,27 +2,27 @@
 
 Measure whether the agent works, then watch it in production.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Evaluate
 
 | Topic | Lesson |
 |---|---|
-| Eval Datasets & Metrics | Planned |
-| Trajectory Evals | Planned |
-| LLM-as-Judge | Planned |
-| Error Analysis | Planned |
-| Human-in-the-Loop Feedback | Planned |
+| Eval Datasets & Metrics | — |
+| Trajectory Evals | — |
+| LLM-as-Judge | — |
+| Error Analysis | — |
+| Human-in-the-Loop Feedback | — |
 
 ## Observe
 
 | Topic | Lesson |
 |---|---|
-| Logging / Tracing | Planned |
-| LangSmith | Planned |
-| Langfuse | Planned |
-| OpenTelemetry | Planned |
-| Cost & Latency Tracking | Planned |
+| Logging / Tracing | — |
+| LangSmith | — |
+| Langfuse | — |
+| OpenTelemetry | — |
+| Cost & Latency Tracking | — |
 
 ## A project to build
 

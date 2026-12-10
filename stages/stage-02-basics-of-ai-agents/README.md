@@ -2,24 +2,24 @@
 
 What an agent is, how it plans, and how agents talk to tools and to each other.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Core Ideas
 
 | Topic | Lesson |
 |---|---|
 | What are AI Agents? | [Read the lesson](lessons/what-are-ai-agents/README.md) |
-| Workflows vs Agents | Planned |
-| Autonomous vs Semi-Autonomous Agents | Planned |
-| Agent Architectures (ReAct, Plan-and-Execute) | Planned |
+| Workflows vs Agents | — |
+| Autonomous vs Semi-Autonomous Agents | — |
+| Agent Architectures (ReAct, Plan-and-Execute) | — |
 
 ## Planning & Teamwork
 
 | Topic | Lesson |
 |---|---|
 | Goal Decomposition | [Read the lesson](lessons/goal-decomposition/README.md) |
-| Task Planning Algorithms | Planned |
-| Multi-Agent Collaboration | Planned |
+| Task Planning Algorithms | — |
+| Multi-Agent Collaboration | — |
 | Self-Reflection Loops | [Read the lesson](lessons/self-reflection-loops/README.md) |
 
 ## Protocols
@@ -27,8 +27,8 @@ Each topic below gets a lesson. A lesson is linked here once it is written and a
 | Topic | Lesson |
 |---|---|
 | MCP | [Read the lesson](lessons/mcp/README.md) |
-| A2A | Planned |
-| Agent Skills | Planned |
+| A2A | — |
+| Agent Skills | — |
 
 ## A project to build
 

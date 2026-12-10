@@ -2,40 +2,40 @@
 
 The frameworks to build with, and the harness that keeps an agent on track.
 
-Each topic below gets a lesson. A lesson is linked here once it is written and approved.
+A topic with a lesson has a link beside it.
 
 ## Frameworks
 
 | Topic | Lesson |
 |---|---|
-| LangChain | Planned |
-| LangGraph | Planned |
-| CrewAI | Planned |
-| LlamaIndex | Planned |
-| Google ADK | Planned |
-| OpenAI Agents SDK | Planned |
-| Claude Agent SDK | Planned |
-| Pydantic AI | Planned |
-| Mastra | Planned |
+| LangChain | — |
+| LangGraph | — |
+| CrewAI | — |
+| LlamaIndex | — |
+| Google ADK | — |
+| OpenAI Agents SDK | — |
+| Claude Agent SDK | — |
+| Pydantic AI | — |
+| Mastra | — |
 
 ## Automation
 
 | Topic | Lesson |
 |---|---|
-| n8n | Planned |
-| Event-Based Triggers | Planned |
+| n8n | — |
+| Event-Based Triggers | — |
 
 ## Harness
 
 | Topic | Lesson |
 |---|---|
-| Agent Loop | Planned |
-| Context & State Management | Planned |
-| Tool Permissions & Sandbox | Planned |
-| Hooks & Guardrails | Planned |
-| Subagents | Planned |
-| Instruction Files (AGENTS.md) | Planned |
-| Checkpoints & Retries | Planned |
+| Agent Loop | — |
+| Context & State Management | — |
+| Tool Permissions & Sandbox | — |
+| Hooks & Guardrails | — |
+| Subagents | — |
+| Instruction Files (AGENTS.md) | — |
+| Checkpoints & Retries | — |
 
 ## A project to build
 

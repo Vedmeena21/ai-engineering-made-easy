@@ -9,7 +9,7 @@ Dated notes on what changed in the guide. Newest first.
 - Published the second lesson, Goal Decomposition, with code that runs without an API key and six tests.
 - Published the first lesson, What are AI Agents?, with code that runs without an API key and six tests.
 
-- Reshaped the stage pages around lessons. Each topic now shows a lesson status instead of links to videos, articles and projects. The stats line counts lessons written. No lesson is published yet.
+- Reshaped the stage pages around lessons, replacing the links to videos, articles and projects.
 
 - Added a short "After the basics" list to each stage page, with free next steps one level deeper than the tables.
 - Added one project idea per stage, written for this guide.
@@ -17,7 +17,7 @@ Dated notes on what changed in the guide. Newest first.
 - Removed links to two repos whose names break the project's naming rule, and one video that did not meet the view and age limits. Four cells now show a dash until a better resource is found.
 - Added a Build link for autonomous versus semi-autonomous agents.
 - Added a security note, a code of conduct, and a check that outside pull requests only change the guide pages. Blank issues are turned off so suggestions use the forms.
-- The repo is being reshaped around lessons on AI engineering. The roadmap and the reading guide are the first release; no lesson is published yet.
+- Reshaped the repo around lessons on AI engineering.
 - First public commits: 10 stages and 103 topics. Each topic has a video, an article and a project link where a good one exists. Some cells still have a dash.
 - Added a contributing guide, issue forms for broken links, suggestions and corrections, and a pull request template.
 - Added a weekly link check and a check on every pull request.
