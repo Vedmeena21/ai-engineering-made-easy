@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is a growing library. The roadmap, project ideas and notes are the owner's own work. The stage tables link to videos, articles and projects by other authors, so a contribution to the tables is a better link or a fix.
+This repo holds lessons written by the owner, and a reading guide that links to videos, articles and projects by other authors. The lessons are not open for outside edits. The reading guide is, so a contribution there is a better link or a fix. To suggest a topic or point out a mistake in a lesson, open an issue.
 
 ## What gets in
 

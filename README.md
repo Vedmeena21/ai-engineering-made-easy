@@ -1,10 +1,12 @@
 # AI Engineering made Easy
 
-![AI Engineering made Easy: a free, growing library](assets/banner.png)
+![AI Engineering made Easy: lessons on AI engineering by Ved Prakash Meena](assets/banner.png)
 
-A free, growing library for learning AI engineering. It holds our own roadmap, project ideas and short notes, with a video to watch, an article to read and a project to build from for almost every topic. New tracks and topics are added over time. The roadmap below is the first track, not the whole repo.
+Lessons on AI engineering by Ved Prakash Meena. Each lesson takes one topic, reads what several good sources say about it, and explains it again in plain words, with working code that is written and tested for this repo. Every lesson ends with the sources it learned from, so you can go deeper.
 
-**Track 1, the roadmap: every topic on one page**
+**Where this stands.** The roadmap below is the map, and it is published. Each stage page also has a reading guide: a video, an article and a project for almost every topic. The lessons themselves are being written one topic at a time, and a lesson is listed as written only once it exists.
+
+**The roadmap: every topic on one page**
 
 ![Every stage and every topic](assets/roadmap.png)
 
@@ -32,7 +34,7 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | Check that an agent works | [Evaluate](stages/stage-09-monitoring-and-evaluation/README.md#evaluate) · [Observe](stages/stage-09-monitoring-and-evaluation/README.md#observe) |
 | Keep an agent safe | [Protect](stages/stage-10-security-and-governance/README.md#protect) · [Control](stages/stage-10-security-and-governance/README.md#control) · [Harness](stages/stage-05-agent-frameworks-and-harness/README.md#harness) |
 
-## Track 1: the roadmap, from first prompt to production
+## The roadmap and reading guide
 
 | # | Stage | What it covers |
 |---|---|---|
