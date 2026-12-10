@@ -19,4 +19,17 @@ Serve, package and ship an agent.
 | Kubernetes | [Kubernetes Crash Course for Absolute Beginners [NEW]](https://www.youtube.com/watch?v=s_o8dwzRlu4) · TechWorld with Nana · 4.0M views · 1:12:04 | [Introduction to Kubernetes (K8s)](https://www.geeksforgeeks.org/devops/introduction-to-kubernetes-k8s/) · GeeksforGeeks | [Kubernetes examples](https://github.com/kubernetes/examples) |
 | CI / CD | [GitHub Actions Tutorial - Deploy Node.js Application with CI CD and GitHub Actions](https://www.youtube.com/watch?v=y7S2oSjJ8PA) · Piyush Garg · 223k views · 33:25 | [Introduction to CI/CD](https://www.geeksforgeeks.org/devops/what-is-ci-cd/) · GeeksforGeeks | [GitHub Actions starter workflows](https://github.com/actions/starter-workflows) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [vLLM documentation](https://docs.vllm.ai/en/latest/) · vLLM project. Serving open models with batching on your own GPU or in the cloud; the step after Ollama.
+- [Run Gemma with Ollama on Cloud Run GPUs](https://docs.cloud.google.com/run/docs/tutorials/gpu-gemma-with-ollama) · Google Cloud. An official tutorial that serves an open model from a container.
+- [FastAPI deployment guide](https://fastapi.tiangolo.com/deployment/) · FastAPI Docs. What changes between uvicorn on a laptop and a real server.
+- [Deployments (Kubernetes)](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) · Kubernetes Docs. Rolling updates, replicas and rollback for a containerised app.
+
+## A project to build
+
+**One agent endpoint, three ways to run it.** Wrap a small question-answering agent in a FastAPI route that takes a question and returns an answer. Put it in a Docker image, then run it first on your own machine, then on a Cloud Run service. Add a Gradio page that calls the same route so a friend can try it in a browser. Add a GitHub Actions file that builds the image on every push and records how long the first request takes in each place.
+
 [Back to all stages](../../README.md)

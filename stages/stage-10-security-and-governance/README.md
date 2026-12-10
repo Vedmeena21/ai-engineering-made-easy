@@ -21,4 +21,17 @@ Keep the agent from being tricked, leaking data or doing too much.
 | Red Team Testing | [AI Red Teaming 101 - Full Course (Episodes 1-10)](https://www.youtube.com/watch?v=DwFVhFdD2fs) · Microsoft Developer · 52k views · 1:17:26 | [GenAI Red Teaming Guide](https://genai.owasp.org/resource/genai-red-teaming-guide/) · OWASP GenAI Security Project | [PyRIT](https://github.com/microsoft/PyRIT) |
 | Data Privacy | [Build Private Agentic AI Flows with LLMs for Data Privacy](https://www.youtube.com/watch?v=-Tz_FWVYgnM) · IBM Technology · 29k views · 7:04 | [LLM02: Sensitive Information Disclosure](https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/) · OWASP GenAI Security Project | [Presidio](https://github.com/data-privacy-stack/presidio) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [OWASP Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) · OWASP GenAI Security Project. A risk list written for agents that use tools.
+- [OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/) · OWASP GenAI Security Project. The full list; the table above links only some entries.
+- [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) · Simon Willison. A short rule: private data, untrusted content and outside communication together mean a leak risk.
+- [garak](https://github.com/NVIDIA/garak) · NVIDIA. A probe-based scanner you run against a model; a next step after PyRIT.
+
+## A project to build
+
+**Break and then lock down a tool-using assistant.** Build a small assistant that reads email-like text files and can call a file tool and a web-fetch tool. Plant instructions inside one of the files and see whether the assistant follows them, then write ten more attack cases and keep them as a repeatable test run. Fix what fails by giving each tool the smallest permission, running the tool code in a container, scanning outputs for secrets and personal data, and keeping keys in environment variables only. Finish with a one-page list of which risks from the OWASP LLM list you covered and which remain open.
+
 [Back to all stages](../../README.md)

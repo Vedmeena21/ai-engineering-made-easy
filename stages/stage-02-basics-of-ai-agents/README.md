@@ -28,4 +28,14 @@ What an agent is, how it plans, and how agents talk to tools and to each other.
 | A2A | [Introduction to Agent2Agent (A2A) Protocol](https://www.youtube.com/watch?v=Fbr_Solax1w) · Google Cloud Tech · 102k views · 8:00 | [Agent2Agent (A2A) Protocol](https://a2a-protocol.org/latest/) · a2a-protocol.org | [a2a-samples](https://github.com/a2aproject/a2a-samples) |
 | Agent Skills | [Claude Agent Skills Explained](https://www.youtube.com/watch?v=fOxC44g8vig) · Anthropic · 266k views · 3:15 | [Agent Skills](https://agentskills.io) · agentskills.io | [skills](https://github.com/anthropics/skills) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) · Hugging Face. Free units that go from agent basics to three frameworks and observability.
+
+## A project to build
+
+**Study planner with a confirm step.** Build an agent that takes a goal such as passing an exam in two weeks and first writes a numbered plan. It then works through the plan in a think, act, observe loop with two tools: one that lists note files and one that searches them. After each step it compares its draft with the plan and revises once if something is missing. Before writing the final schedule to disk it asks you to confirm, and one of the two tools can also be exposed through a small MCP server.
+
 [Back to all stages](../../README.md)

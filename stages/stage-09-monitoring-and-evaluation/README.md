@@ -22,4 +22,16 @@ Measure whether the agent works, then watch it in production.
 | OpenTelemetry | [What is OTel? \| OTel for Beginners - The JavaScript Journey](https://www.youtube.com/watch?v=iEEIabOha8U) · OpenTelemetry · 94k views · 9:11 | [Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) · OpenTelemetry | [OpenLLMetry](https://github.com/traceloop/openllmetry) |
 | Cost & Latency Tracking | — | [Token and cost tracking](https://langfuse.com/docs/observability/features/token-and-cost-tracking) · Langfuse | [LiteLLM](https://github.com/BerriAI/litellm) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [Inspect](https://inspect.aisi.org.uk/) · UK AI Security Institute. An eval framework with datasets, solvers and scorers, including agent evals.
+- [promptfoo introduction](https://www.promptfoo.dev/docs/intro/) · promptfoo. A config-file test runner for prompts and models, useful for regression checks in CI.
+- [Develop tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · Anthropic. Defining success criteria and grading methods: code, human or LLM.
+
+## A project to build
+
+**Trace, label and gate a small agent.** Take a small agent with two or three tools and log every run to Langfuse or Phoenix, with token cost and latency on each trace. Run it on thirty varied questions, read the traces, and write down in plain words what went wrong in each failed run. Group those notes into four or five failure types and turn the most common type into a test set of ten cases with a judge or a code check. Add a script that fails if the pass rate drops or the average cost per run rises above a limit you set.
+
 [Back to all stages](../../README.md)

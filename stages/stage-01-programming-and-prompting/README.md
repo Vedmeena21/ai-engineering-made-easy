@@ -29,4 +29,17 @@ The code and the prompts every later stage builds on.
 | System Prompt Design | [Prompting for Agents \| Code w/ Claude](https://www.youtube.com/watch?v=XSZP9GhhuAc) · Anthropic · 102k views · 29:27 | [System prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role) · Anthropic Docs | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
 | Self-Critique & Retry Loops | [Anthropic Workshop: Build Agents That Run for Hours](https://www.youtube.com/watch?v=mR-WAvEPRwE) · AI Engineer · 110k views · 1:15:40 | [Workflows and agents](https://docs.langchain.com/oss/python/langgraph/workflows-agents) · LangChain Docs | [evaluator_optimizer notebook (Anthropic Cookbook)](https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/evaluator_optimizer.ipynb) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) · Harvard. A ten-week Python course with problem sets, for when one video is not enough.
+- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) · MIT. Shell, Git, debugging and the other daily tools around code.
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) · Al Sweigart. A free book of small scripts: files, CSV and JSON, web scraping.
+- [Prompt engineering guide](https://developers.openai.com/api/docs/guides/prompt-engineering) · OpenAI. A second vendor's view on prompting, to read next to the Claude docs above.
+
+## A project to build
+
+**Receipt reader with a retry loop.** Write a Python script that reads a folder of plain-text receipts and sends each one to an LLM API with a short system prompt. The model must answer with JSON for store, date and total, which the script checks against a schema. If the check fails, the script sends the error back and tries again up to three times, then logs the file as failed. Valid rows go into a SQLite table, and a small SQL query and a Bash one-liner give the monthly totals.
+
 [Back to all stages](../../README.md)

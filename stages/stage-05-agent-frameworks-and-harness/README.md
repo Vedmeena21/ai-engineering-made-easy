@@ -35,4 +35,17 @@ The frameworks to build with, and the harness that keeps an agent on track.
 | Instruction Files (AGENTS.md) | [The CLAUDE.md file](https://www.youtube.com/watch?v=O0FGCxkHM-U) · Claude · 645k views · 3:01 | [AGENTS.md](https://agents.md/) · agents.md (open format) | [agents.md](https://github.com/agentsmd/agents.md) |
 | Checkpoints & Retries | [Persistence in LangGraph \| Time Travel in LangGraph \| CampusX](https://www.youtube.com/watch?v=_IPP7_Bi8uA) · CampusX · 115k views · 58:14 | [LangGraph persistence](https://docs.langchain.com/oss/python/langgraph/persistence) · LangChain | [langgraph](https://github.com/langchain-ai/langgraph) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [DSPy vs. LangGraph: AI Agent Frameworks Explained (Stanford CS329Z, Lecture 5)](https://www.youtube.com/watch?v=q0Q-Hy8TTps) · Stanford Online. A 77-minute lecture that compares two styles of agent framework.
+- [Agent loop (Claude Agent SDK)](https://code.claude.com/docs/en/agent-sdk/agent-loop) · Anthropic. How one agent turn runs: tools, context and stop conditions.
+- [Microsoft Agent Framework overview](https://learn.microsoft.com/en-us/agent-framework/overview/) · Microsoft. The overview page for Microsoft's agent framework.
+- [Build a Coding Agent Harness From an Empty Loop](https://www.youtube.com/watch?v=hUCn9ZnXujQ) · AI Engineer (Tejas Kumar). A live build that shows the parts of a harness around a bare loop.
+
+## A project to build
+
+**Support triage agent with a guarded loop.** Build a small agent that reads a folder of sample support tickets and files each one as bug, billing or question, using one framework of your choice. Write the loop so each step is saved as a checkpoint and a failed tool call is retried twice before it is logged. Add a hook or permission check that blocks any tool call outside the tickets folder, and put the rules the agent must follow in an AGENTS.md file. Finish by splitting the work into a main agent and one subagent that only drafts replies.
+
 [Back to all stages](../../README.md)

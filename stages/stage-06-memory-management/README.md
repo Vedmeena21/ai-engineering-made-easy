@@ -20,4 +20,17 @@ How an agent remembers: short-term, long-term, and where the data lives.
 | Chroma | [Vector Databases Full Course for Beginners – Embeddings, Similarity Search & ChromaDB](https://www.youtube.com/watch?v=lR931Iz8Z6U) · freeCodeCamp.org · 167k views · 1:39:33 | [Introduction to ChromaDB](https://www.geeksforgeeks.org/nlp/introduction-to-chromadb/) · GeeksforGeeks | [chroma](https://github.com/chroma-core/chroma) |
 | pgvector | [PGVector: Turn PostgreSQL Into A Vector Database](https://www.youtube.com/watch?v=j1QcPSLj7u0) · NeuralNine · 68k views · 20:04 | [pgvector](https://www.geeksforgeeks.org/data-science/pgvector/) · GeeksforGeeks | [pgvector-python](https://github.com/pgvector/pgvector-python) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [How AI Agent Memory Works: MemGPT & Memory Types (Stanford CS329Z, Lecture 7)](https://www.youtube.com/watch?v=qh5tP6PBZ6U) · Stanford Online. A 79-minute lecture on memory types and the MemGPT design.
+- [LangMem core concepts](https://langchain-ai.github.io/langmem/concepts/conceptual_guide/) · LangChain. Semantic, episodic and procedural memory, and when to write each.
+- [Memory tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool) · Anthropic. A file-based memory that the model reads and writes across sessions.
+- [Introduction to stateful agents](https://docs.letta.com/v1-sdk/concepts/stateful-agents) · Letta. Memory blocks and persistence, explained by the maintainers.
+
+## A project to build
+
+**Study buddy that remembers across sessions.** Build a chat assistant for one subject that keeps the current conversation in short-term state and writes lasting facts about the learner, such as weak topics, to a store. Save each finished study session as a short episode note and retrieve the closest past episodes from a vector store when a new session starts. When the conversation gets long, compress older turns into a summary and keep the last few verbatim. Test it by closing the program, reopening it, and checking that the assistant brings up what you struggled with last time.
+
 [Back to all stages](../../README.md)

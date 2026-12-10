@@ -21,4 +21,15 @@ Give an agent your own documents and get useful answers back.
 | Agentic RAG | [What is Agentic RAG?](https://www.youtube.com/watch?v=0z9_MhcYvcY) · IBM Technology · 369k views · 5:42 | [Agentic RAG](https://www.geeksforgeeks.org/artificial-intelligence/what-is-agentic-rag/) · GeeksforGeeks | [AI Agents for Beginners, lesson 5: Agentic RAG](https://github.com/microsoft/ai-agents-for-beginners/tree/main/05-agentic-rag) |
 | GraphRAG | [GraphRAG vs. Traditional RAG: Higher Accuracy & Insight with LLM](https://www.youtube.com/watch?v=Aw7iQjKAX2k) · IBM Technology · 238k views · 4:17 | [What is GraphRAG?](https://www.geeksforgeeks.org/blogs/what-is-graphrag/) · GeeksforGeeks | [GraphRAG (Microsoft)](https://github.com/microsoft/graphrag) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [Introducing Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) · Anthropic. Adds a short context line to each chunk before indexing; reports fewer failed retrievals.
+- [Building performant RAG applications for production](https://developers.llamaindex.ai/python/framework/optimizing/production_rag/) · LlamaIndex Docs. What to change when a basic RAG app underperforms.
+
+## A project to build
+
+**Chunk size test on your own notes.** Pick 20 pages of your own notes or a public manual and split them in three ways: fixed size, by sentence, and by heading. Index each version in the same vector store and write ten questions whose answers you know. Run every question against all three indexes with and without a reranker, and write down which chunk is returned each time. The result is a small table that shows which splitting and which retrieval setting works for that text.
+
 [Back to all stages](../../README.md)

@@ -23,4 +23,17 @@ Pick a model and call it through an API.
 | Streaming | [Streaming LLM Responses with FastAPI](https://www.youtube.com/watch?v=xTTtqwGWemw) · Irtiza Hafiz · 12k views · 10:38 | [Streaming Messages](https://platform.claude.com/docs/en/build-with-claude/streaming) · Anthropic | [OpenAI Cookbook: How to stream completions (notebook)](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_stream_completions.ipynb) |
 | Prompt Caching | [What is Prompt Caching? Optimize LLM Latency with AI Transformers](https://www.youtube.com/watch?v=u57EnkQaUTY) · IBM Technology · 135k views · 9:06 | [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) · Anthropic | [Anthropic Cookbook: prompt caching (notebook)](https://github.com/anthropics/claude-cookbooks/blob/main/misc/prompt_caching.ipynb) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [Extended thinking](https://platform.claude.com/docs/en/build-with-claude/extended-thinking) · Anthropic. How to set a thinking budget and read the reasoning in the API.
+- [Structured output (Gemini API)](https://ai.google.dev/gemini-api/docs/structured-output) · Google. The same task with a third provider, so you can see what is common and what is vendor-specific.
+- [Rate limits (Claude API)](https://platform.claude.com/docs/en/api/rate-limits) · Anthropic. How real limits, tiers and headers work.
+- [Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization) · OpenAI. Ways to cut response time: fewer tokens, parallel calls, streaming, caching.
+
+## A project to build
+
+**One question, three models.** Write a small command line tool that takes one question and sends it to two hosted models and one local model through Ollama. Each answer must come back as JSON with the same fields (answer, confidence, short reason) using the structured output feature each provider offers. Stream the text as it arrives, retry on a rate limit with a wait, and read keys from environment variables only. Print a table with the three answers, response time and token counts so you can compare them.
+
 [Back to all stages](../../README.md)

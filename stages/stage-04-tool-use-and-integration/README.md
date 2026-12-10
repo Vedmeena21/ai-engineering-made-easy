@@ -20,4 +20,17 @@ Give a model tools it can call, then let it run code and browse.
 | Computer Use | [Claude NEW Computer Use in 6 Minutes](https://www.youtube.com/watch?v=ZUBJqLGKoZI) · Developers Digest · 60k views · 6:15 | [Computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) · Anthropic | [Anthropic Quickstarts: computer-use-demo](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) |
 | Web Browsing | [Browser Use: This New AI Agent Can Do Anything (Full AI Scraping Tutorial)](https://www.youtube.com/watch?v=zGkVKix_CRU) · Tech With Tim · 192k views · 22:28 | [Browser Use documentation](https://docs.browser-use.com) · Browser Use | [browser-use](https://github.com/browser-use/browser-use) |
 
+## After the basics
+
+Free next steps, one level deeper than the tables above.
+
+- [Model Context Protocol specification](https://modelcontextprotocol.io/specification/2026-07-28) · modelcontextprotocol.io. The protocol itself, one level below the intro pages.
+- [Introducing advanced tool use for Claude](https://www.anthropic.com/research/advanced-tool-use) · Anthropic. New ways to let a model find and call tools without loading them all.
+- [Code execution with MCP for efficient agents](https://www.anthropic.com/research/code-execution-with-mcp) · Anthropic. Why calling tools through code can cost fewer tokens.
+- [Function calling](https://developers.openai.com/api/docs/guides/function-calling) · OpenAI. Defining functions, strict schemas and parallel calls.
+
+## A project to build
+
+**Notes folder assistant.** Build a small assistant that answers questions about a folder of text notes on your machine. Expose three tools through an MCP server: list files, read a file, and write a new summary file, with the folder path fixed and paths outside it refused. Write each tool description and input schema so that a model picks the right one without hints, then test them with a model and fix any wrong calls. Add a fourth tool that fetches one web page, and have the assistant save a short summary of it into the folder.
+
 [Back to all stages](../../README.md)
