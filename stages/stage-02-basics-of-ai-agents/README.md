@@ -27,7 +27,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | MCP | [Read the lesson](lessons/mcp/README.md) |
-| A2A | — |
+| A2A | [Read the lesson](lessons/a2a/README.md) |
 | Agent Skills | — |
 
 ## A project to build

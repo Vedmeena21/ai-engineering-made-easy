@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- Published the lesson A2A, on version 1.0, with a small agent server and client that run on one machine without an API key and 22 tests.
 - Published the lesson Workflows vs Agents, with a workflow, an agent and a hybrid compared in code that runs without an API key and 7 tests.
 - Published the fourth lesson, MCP, on the 2026-07-28 protocol version, with a small server and client that run without an API key and 15 tests.
 - Published the third lesson, Self-Reflection Loops, with code that runs without an API key and 19 tests.
