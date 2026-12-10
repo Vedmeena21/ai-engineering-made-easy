@@ -4,13 +4,13 @@
 
 Free lessons on AI engineering are being written here, one topic at a time. Each lesson will explain the idea in plain words, show it in small code that has been run and tested, and point out where it goes wrong. Every lesson will end with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
 
-**Where this stands.** The roadmap below is the map, and it is published. Each stage page lists its topics, and a lesson is linked there once it is written. No lesson is published yet. They are being written one topic at a time, and a lesson is listed here only once it exists.
+**Where this stands.** The roadmap below is the map, and it is published. Each stage page lists its topics, and a lesson is linked there once it is written. The first lesson, [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md), is published. The rest are being written one topic at a time, and a lesson is listed here only once it exists.
 
 **The roadmap: every topic on one page**
 
 ![Every stage and every topic](assets/roadmap.png)
 
-<!--stats-->Topics: 103. Lessons written: 0. Last checked: December 2026.<!--/stats-->
+<!--stats-->Topics: 103. Lessons written: 1. Last checked: December 2026.<!--/stats-->
 
 ## Start here
 

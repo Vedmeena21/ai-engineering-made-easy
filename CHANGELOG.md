@@ -4,6 +4,8 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- Published the first lesson, What are AI Agents?, with code that runs without an API key and six tests.
+
 - Reshaped the stage pages around lessons. Each topic now shows a lesson status instead of links to videos, articles and projects. The stats line counts lessons written. No lesson is published yet.
 
 - Added a short "After the basics" list to each stage page, with free next steps one level deeper than the tables.

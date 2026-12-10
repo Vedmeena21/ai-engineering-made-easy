@@ -8,7 +8,7 @@ Each topic below gets a lesson. A lesson is linked here once it is written and a
 
 | Topic | Lesson |
 |---|---|
-| What are AI Agents? | Planned |
+| What are AI Agents? | [Read the lesson](lessons/what-are-ai-agents/README.md) |
 | Workflows vs Agents | Planned |
 | Autonomous vs Semi-Autonomous Agents | Planned |
 | Agent Architectures (ReAct, Plan-and-Execute) | Planned |
