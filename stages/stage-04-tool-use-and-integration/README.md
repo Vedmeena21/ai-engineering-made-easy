@@ -6,10 +6,10 @@ Give a model tools it can call, then let it run code and browse.
 
 | Topic | Watch | Read | Build |
 |---|---|---|---|
-| Tool Design & Schemas | — | [Writing effective tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) · Anthropic Engineering | [Anthropic Cookbook: tool_use](https://github.com/anthropics/claude-cookbooks/tree/main/tool_use) |
+| Tool Design & Schemas | [Your MCP Server is Bad (and you should feel bad)](https://www.youtube.com/watch?v=96G7FLab8xc) · AI Engineer · 23k views · 54:33 | [Writing effective tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) · Anthropic Engineering | [Anthropic Cookbook: tool_use](https://github.com/anthropics/claude-cookbooks/tree/main/tool_use) |
 | External API Calling | [5 Ways to Connect AI Agents to Tools: From APIs to MCP](https://www.youtube.com/watch?v=BHGTA6ZEls4) · IBM Technology · 33k views · 11:28 | [Python Requests](https://www.geeksforgeeks.org/python/python-requests-tutorial/) · GeeksforGeeks | [OpenAI Cookbook: call functions with chat models (notebook)](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_call_functions_with_chat_models.ipynb) |
 | MCP Servers | [The Model Context Protocol (MCP)](https://www.youtube.com/watch?v=CQywdSdi5iA) · Anthropic · 260k views · 19:35 | [Model Context Protocol (MCP)](https://www.geeksforgeeks.org/artificial-intelligence/model-context-protocol-mcp/) · GeeksforGeeks | [MCP reference servers](https://github.com/modelcontextprotocol/servers) |
-| File Reader / Writer | [Claude MCP - Filesystem Server \| Claude can mange your system files \| Episode 4](https://www.youtube.com/watch?v=8qcH9tboULU) · AyyazTech · 7k views · 23:43 | [File Handling in Python](https://www.geeksforgeeks.org/python/file-handling-python/) · GeeksforGeeks | [MCP filesystem server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) |
+| File Reader / Writer | — | [File Handling in Python](https://www.geeksforgeeks.org/python/file-handling-python/) · GeeksforGeeks | [MCP filesystem server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) |
 
 ## Run & Browse
 
