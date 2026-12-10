@@ -7,7 +7,8 @@ Dated notes on what changed in the guide. Newest first.
 - Added a short "After the basics" list to each stage page, with free next steps one level deeper than the tables.
 - Added one project idea per stage, written for this guide.
 - Replaced eleven links that were old, thin or no longer maintained, including the reflection, text splitting, tool design and error analysis rows.
-- Removed links to two repos whose names we do not want to carry (and one video that did not meet our view and age limits). Four cells now show a dash until a better resource is found.
+- Removed links to two repos whose names we do not want to carry (and one video that did not meet our view and age limits). Three cells now show a dash until a better resource is found.
+- Added a Build link for autonomous versus semi-autonomous agents.
 - The guide is a growing library. The roadmap is the first track; more tracks will be added.
 - First public commits: 10 stages and 103 topics. Each topic has a video, an article and a project link where a good one exists. Some cells still have a dash.
 - Added a contributing guide, issue forms for broken links, suggestions and corrections, and a pull request template.

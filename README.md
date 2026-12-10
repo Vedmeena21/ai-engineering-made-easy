@@ -8,7 +8,7 @@ A free, growing library for learning AI engineering. It holds our own roadmap, p
 
 ![Every stage and every topic](assets/roadmap.png)
 
-<!--stats-->Topics: 103. With a video, an article and a project: 98. Last checked: December 2026.<!--/stats-->
+<!--stats-->Topics: 103. With a video, an article and a project: 99. Last checked: December 2026.<!--/stats-->
 
 ## Start here
 
