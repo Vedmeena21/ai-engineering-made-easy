@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is where lessons on AI engineering are being written. The first one is published and more are on the way. The lessons are maintained in one place and are not open for outside edits, so a contribution here is a suggestion, and the maintainer decides what to do with it.
+This repo is where lessons on AI engineering are being written. The first ones are published and more are on the way. The lessons are maintained in one place and are not open for outside edits, so a contribution here is a suggestion, and the maintainer decides what to do with it.
 
 ## What helps
 

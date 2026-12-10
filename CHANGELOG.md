@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- Published the second lesson, Goal Decomposition, with code that runs without an API key and six tests.
 - Published the first lesson, What are AI Agents?, with code that runs without an API key and six tests.
 
 - Reshaped the stage pages around lessons. Each topic now shows a lesson status instead of links to videos, articles and projects. The stats line counts lessons written. No lesson is published yet.
