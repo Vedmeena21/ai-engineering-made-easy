@@ -1,6 +1,6 @@
 # Contributing
 
-This repo holds lessons written by the owner, and a reading guide that links to videos, articles and projects by other authors. The lessons are not open for outside edits. The reading guide is, so a contribution there is a better link or a fix. To suggest a topic or point out a mistake in a lesson, open an issue.
+This repo is where the owner is writing lessons on AI engineering. None are published yet. It also has a reading guide that links to videos, articles and projects by other authors. The lessons will not be open for outside edits. The reading guide is, so a contribution there is a better link or a fix. To suggest a topic or point out a mistake in a lesson, open an issue.
 
 ## What gets in
 

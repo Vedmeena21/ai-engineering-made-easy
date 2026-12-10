@@ -2,9 +2,9 @@
 
 ![AI Engineering made Easy: lessons on AI engineering by Ved Prakash Meena](assets/banner.png)
 
-Lessons on AI engineering by Ved Prakash Meena. Each lesson takes one topic, reads what several good sources say about it, and explains it again in plain words, with working code that is written and tested for this repo. Every lesson ends with the sources it learned from, so you can go deeper.
+Lessons on AI engineering by Ved Prakash Meena are being written here. Each one will take a single topic, read what several good sources say about it, and explain it again in plain words, with working code written and tested for this repo. Every lesson will end with the sources it learned from, so you can go deeper.
 
-**Where this stands.** The roadmap below is the map, and it is published. Each stage page also has a reading guide: a video, an article and a project for almost every topic. The lessons themselves are being written one topic at a time, and a lesson is listed as written only once it exists.
+**Where this stands.** The roadmap below is the map, and it is published. Each stage page also has a reading guide: a video, an article and a project for almost every topic. No lesson is published yet. They are being written one topic at a time, and a lesson is listed here only once it exists.
 
 **The roadmap: every topic on one page**
 
