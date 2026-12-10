@@ -26,7 +26,7 @@ Each topic below gets a lesson. A lesson is linked here once it is written and a
 
 | Topic | Lesson |
 |---|---|
-| MCP | Planned |
+| MCP | [Read the lesson](lessons/mcp/README.md) |
 | A2A | Planned |
 | Agent Skills | Planned |
 
