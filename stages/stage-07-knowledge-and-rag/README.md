@@ -10,7 +10,7 @@ A topic with a lesson has a link beside it.
 |---|---|
 | RAG | — |
 | Embedding Models | — |
-| Document Loaders | — |
+| Document Loaders | [Read the lesson](lessons/document-loaders/README.md) |
 | Text Splitters (Chunking) | — |
 
 ## Better Retrieval
