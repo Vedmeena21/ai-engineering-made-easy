@@ -2,6 +2,10 @@
 
 Dated notes on what changed in the guide. Newest first.
 
+## 2026-12-17
+
+- projects: add the first project, Answer with receipts, a RAG system that cites its source and refuses low-confidence answers, no API key, 20 tests
+
 ## 2026-12-10
 
 - lessons: add Embedding Models, no API key, 17 tests

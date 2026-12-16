@@ -18,6 +18,7 @@ Free lessons on AI engineering. Each one explains a single idea in plain words, 
 - Already write Python: start at stage 2, then jump to the stage you need.
 - Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
 - Found a mistake or want a topic added: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Want a finished, runnable example rather than a lesson: see [projects/](projects/README.md).
 
 ## Pick by goal
 
