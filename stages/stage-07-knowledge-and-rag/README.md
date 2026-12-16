@@ -11,7 +11,7 @@ A topic with a lesson has a link beside it.
 | RAG | [Read the lesson](lessons/rag/README.md) |
 | Embedding Models | — |
 | Document Loaders | [Read the lesson](lessons/document-loaders/README.md) |
-| Text Splitters (Chunking) | — |
+| Text Splitters (Chunking) | [Read the lesson](lessons/text-splitters-chunking/README.md) |
 
 ## Better Retrieval
 
