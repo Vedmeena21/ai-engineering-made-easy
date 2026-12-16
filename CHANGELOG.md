@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- lessons: add Reranking, no API key, 14 tests
 - lessons: add Text Splitters, no API key, 20 tests
 - lessons: add Hybrid Search, no API key, 19 tests
 - lessons: add RAG, no API key, 16 tests
