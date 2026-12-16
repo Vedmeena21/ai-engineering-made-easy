@@ -18,7 +18,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | Query Refinement | [Read the lesson](lessons/query-refinement/README.md) |
-| Hybrid Search | — |
+| Hybrid Search | [Read the lesson](lessons/hybrid-search/README.md) |
 | Reranking | — |
 | Agentic RAG | [Read the lesson](lessons/agentic-rag/README.md) |
 | GraphRAG | [Read the lesson](lessons/graphrag/README.md) |

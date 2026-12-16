@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- lessons: add Hybrid Search, no API key, 19 tests
 - lessons: add RAG, no API key, 16 tests
 - lessons: add Agentic RAG, no API key, 7 tests
 - lessons: add Query Refinement, no API key, 21 tests
