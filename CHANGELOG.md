@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- lessons: add Query Refinement, no API key, 21 tests
 - lessons: add GraphRAG, no API key, 8 tests
 - lessons: add Document Loaders, no API key, 23 tests
 - Published the lesson A2A, on version 1.0, with a small agent server and client that run on one machine without an API key and 22 tests.
