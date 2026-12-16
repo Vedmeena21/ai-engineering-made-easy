@@ -21,7 +21,7 @@ A topic with a lesson has a link beside it.
 | Hybrid Search | — |
 | Reranking | — |
 | Agentic RAG | — |
-| GraphRAG | — |
+| GraphRAG | [Read the lesson](lessons/graphrag/README.md) |
 
 ## A project to build
 

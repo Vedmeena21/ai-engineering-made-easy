@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- lessons: add GraphRAG, no API key, 8 tests
 - lessons: add Document Loaders, no API key, 23 tests
 - Published the lesson A2A, on version 1.0, with a small agent server and client that run on one machine without an API key and 22 tests.
 - Published the lesson Workflows vs Agents, with a workflow, an agent and a hybrid compared in code that runs without an API key and 7 tests.
