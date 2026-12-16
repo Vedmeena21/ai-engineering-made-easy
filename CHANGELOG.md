@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-10
 
+- lessons: add Agentic RAG, no API key, 7 tests
 - lessons: add Query Refinement, no API key, 21 tests
 - lessons: add GraphRAG, no API key, 8 tests
 - lessons: add Document Loaders, no API key, 23 tests
