@@ -19,11 +19,11 @@ A self-reflection loop makes an attempt, has something judge it, turns the judge
 
 Some names you will meet:
 
-- **Self-Refine** (Madaan et al., 2023): one model writes, critiques and rewrites.
-- **Reflexion** (Shinn et al., 2023): lessons from failed attempts are kept as text for the next attempt, usually only the last one to three. They go into the context, the text the model can see on a turn; its weights do not change.
-- **CRITIC** (Gou et al., 2023): the critique is built from the results of external tools.
-- **Evaluator-optimizer** (Anthropic, 2024): one model call generates and another evaluates, in a loop.
-- **Intrinsic self-correction** (Huang et al., 2023): revising with no outside information at all.
+- **Self-Refine**: one model writes, critiques and rewrites.
+- **Reflexion**: lessons from failed attempts are kept as text for the next attempt, usually only the last one to three. They go into the context, the text the model can see on a turn; its weights do not change.
+- **CRITIC**: the critique is built from the results of external tools.
+- **Evaluator-optimizer**: one model call generates and another evaluates, in a loop.
+- **Intrinsic self-correction**: revising with no outside information at all.
 
 ### One round at a time
 
@@ -41,43 +41,31 @@ The loop helps most when checking is much easier than producing the answer.
 
 ### Where the feedback comes from
 
-**From outside the model.** Running code, tests, a compiler or type checker, a calculator, a rule written in code, a search result, a success signal from the environment or a person. These bring information the model did not have, but check only what they were written to check. A model can also misread a correct tool result (CRITIC).
+**From outside the model.** Running code, tests, a compiler or type checker, a calculator, a rule written in code, a search result, a success signal from the environment or a person. These bring information the model did not have, but check only what they were written to check. A model can also misread a correct tool result.
 
-**Tests the model writes itself** sit in between. Running them is mechanical, but the model chose which cases to test. Reflexion reports a case where this hurt (2023): on MBPP, a set of small Python programming problems, the loop ended at 77% against 80% for a single try. 16.3% of the solutions that passed the self-written tests were still wrong, compared with 1.4% on another benchmark, HumanEval.
+**Tests the model writes itself** sit in between. Running them is mechanical, but the model chose which cases to test. Self-written tests can sometimes pass while the actual solution is still wrong; this tends to happen more often on some benchmarks than others.
 
-**From a model.** Asking the same model in the same conversation is cheapest and least independent, and it tends to approve its own work. A fresh context (a new conversation without the earlier messages) that sees only the output and the criteria, or a different model, removes some of that pull. It is still a model judging. Anthropic reports (2026) that a separate evaluator still leaned lenient until its prompt had been tuned several times: it could notice a genuine fault and still approve the work, having decided it was minor.
+**From a model.** Asking the same model in the same conversation is cheapest and least independent, and it tends to approve its own work. A fresh context (a new conversation without the earlier messages) that sees only the output and the criteria, or a different model, removes some of that pull. It is still a model judging. A separate model evaluator often requires careful prompt tuning to avoid being too lenient: it can notice genuine faults and still approve the work after deciding it was minor.
 
-A model judge does better with explicit criteria and with a way to act on the output, such as clicking through a running app, instead of only reading it (Anthropic). Judging is also easier when an answer splits into parts, each easier to check than the whole (Kamoi et al., 2024).
+A model judge does better with explicit criteria and with a way to act on the output, such as clicking through a running app, instead of only reading it. Judging is also easier when an answer splits into parts, each easier to check than the whole.
 
 Before trusting a model judge, test it (this is advice from this lesson). Run it on attempts you already know to be good or bad, and count the false passes and the false rejects.
 
 The opposite fault exists too. Ask for criticism and you will tend to get it, whether or not the work needs it. Acting on every point bloats the result (Claude Code documentation). Let the judge say "pass", and say which findings count.
 
-### Results from studies
-
-All of these results belong to the models of their date.
-
-Self-Refine (2023) reported that feedback from the model itself improved most of its seven tasks over up to four rounds, with several of them scored by preference (which output a rater liked more, not whether it was right). On grade-school maths it was flat for three models: 64.1% to 64.1%, 74.8% to 75.0% and 92.9% to 93.1%. In 94% of cases ChatGPT's feedback on that task was that "everything looks good", so errors usually went unnoticed. CRITIC (2023) found that critique with tools usually beat the same setup without them.
-
-Huang et al. (2023) removed the correct answers from the loop and saw reasoning accuracy fall. GPT-4 on a grade-school maths set scored 95.5% at first, 91.5% after one round of self-correction and 89.0% after two. When the answer key chose the stopping point, the score was 97.5%. GPT-4-Turbo dropped less and partly recovered (91.5%, 88.0%, 90.0%). The paper's explanation for the losses is that models cannot properly judge their own reasoning, so some right answers get changed. The same paper found that some earlier gains came from a weak first prompt: writing the requirement into that prompt beat the loop.
-
-That 97.5% is only an upper limit: the answer key stops the loop at a right answer, and in real use you usually have no key.
-
-Self-Correction Bench (Tsui, first version 2025, third 2026) planted identical mistakes in two places. Across 14 open-source models that are not reasoning models (models trained to work through steps before answering), the model often fixed it in the user's message but not in its own earlier reply, an average relative shortfall of 64.5%. The errors were injected, so this is not a real-use failure rate. Reasoning models showed a small or negative gap, and for the other models, adding the word "Wait" after the error shrank the gap a lot. This is one author's study.
-
 ### What is agreed and what is disputed
 
-The sources agree that reliable outside feedback is the safer way to get gains, and that unchecked self-judgement can both miss errors and damage right answers.
+Reliable outside feedback tends to give safer gains than unchecked self-judgement, which can both miss errors and damage right answers.
 
-They disagree on whether review with no outside signal helps. Self-Refine (2023) and a preprint by Stav et al. (June 2026, not peer reviewed) report gains; the second ran one round on five current models, with large, consistent gains on Boolean satisfiability problems, whose answers can be checked against each condition, and some losses elsewhere. Huang et al. (2023) and the survey by Kamoi et al. (2024) find no such gains shown for reasoning under fair tests, and note that some come from weak first prompts or answer keys. A likely explanation, which is a reading and not a finding, is that the studies differ in tasks, models and prompts, and that a second look helps when it can see what is wrong.
+There is disagreement on whether review with no outside signal helps. Self-review alone sometimes shows a gain, particularly on tasks where answers can be verified (like mathematical problems), but on complex reasoning the gain is often small or absent, and some of the gains that are reported can be traced to a weak first prompt or access to correct answers that would not exist in real use.
 
-Newer models also check some work inside their own reasoning (Stanford CS329Z, 2026), which may reduce the value of a separate loop. The sources used here do not test this kind of loop inside long agent runs with today's strongest models in a controlled way, so treat that as open.
+Task, model and prompt all affect whether a second look helps. A likely explanation: a second look helps when it can see what is actually wrong. Newer models also check some work inside their reasoning itself, which may reduce the value of a separate evaluation loop. This kind of loop inside long agent runs with current strong models has not been extensively tested in controlled setups, so the question remains open.
 
 ### Cost and stopping
 
-With a model judge, Huang et al. count one call for a direct answer, three for one round and five for two. Compare that with several independent tries and a vote or code check. In long builds the bill can be much larger. In one Anthropic experiment (2026), a single agent took 20 minutes and $9, while a planner, generator and evaluator together took 6 hours and $200. The better result cannot be credited to the evaluator alone. The same team found the evaluator worth paying for only when a task was more than the model could do reliably alone.
+With a model judge, the cost grows with each round: more calls than a direct answer, and in long builds the bill can be much larger. Evaluation loops have higher per-round costs than other approaches like independent tries with a vote or code check. An evaluator is typically worth the cost only when a task is more than a single model can do reliably alone.
 
-Always set a round limit. Gains tend to shrink after the first rounds (CRITIC, Self-Refine), but a long creative build at Anthropic ran 5 to 15 rounds, so there is no universal number. Also stop when the same answer or tool result comes back twice (the code here compares answers only), and when time, tokens or money run out. Check what your framework does by default: in Google ADK's Python `LoopAgent`, the maximum number of iterations is `None`, so the loop runs until a sub-agent signals exit.
+Always set a round limit. Gains tend to shrink after the first rounds, but creative tasks can sometimes run many rounds to convergence. There is no universal number; it depends on the task and the feedback quality. Also stop when the same answer or tool result comes back twice (the code here compares answers only), and when time, tokens or money run out. Check what your framework does by default: some frameworks run loops indefinitely by default, so an explicit limit is important.
 
 ## A small version in code
 
@@ -223,13 +211,13 @@ The wrong self-judgement is scripted. The demo is not evidence about how often a
 ## Where it goes wrong
 
 - There are no fixed criteria, so the judge moves the target each round.
-- The feedback is vague or wrong. Among Self-Refine's failures on maths and code, 33% located the error wrongly and 61% suggested an unsuitable fix, against 6% where the rewrite went wrong.
+- The feedback is vague or wrong. Vague feedback often misses where errors are or suggests unsuitable fixes.
 - The loop hits its limit and returns the last attempt as if it had passed.
 - A model's approval, or a weak check, is treated as proof.
 - The loop is compared with a poor first prompt, or with one call when it used several.
 - A redo repeats an action with side effects (changes outside the program), such as sending a message twice.
 
-Two pieces of advice from this lesson. Do not let the generator edit or weaken the check that judges it. Skip the loop when there are no clear criteria, when no feedback would change the answer, when you cannot afford the delay or when one good prompt already passes. Anthropic's signs of a good fit: a person's comments would clearly improve the output, and a model can produce such comments.
+Two pieces of advice from this lesson. Do not let the generator edit or weaken the check that judges it. Skip the loop when there are no clear criteria, when no feedback would change the answer, when you cannot afford the delay or when one good prompt already passes. Signs of a good fit: a person's comments would clearly improve the output, and a model can produce such comments.
 
 ## Check yourself
 
@@ -256,17 +244,3 @@ Two pieces of advice from this lesson. Do not let the generator edit or weaken t
 
 </details>
 
-## Sources
-
-1. Madaan et al., "Self-Refine: Iterative Refinement with Self-Feedback" (2023). https://arxiv.org/abs/2303.17651. Taken: the name and loop, the maths results, the failure breakdown and shrinking returns. Licence: CC BY 4.0.
-2. Shinn et al., "Reflexion: Language Agents with Verbal Reinforcement Learning" (2023). https://arxiv.org/abs/2303.11366. Taken: the name, text lessons kept across attempts and the self-written test result. Licence: CC BY 4.0.
-3. Gou et al., "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing" (2023). https://arxiv.org/abs/2305.11738. Taken: critique from external tools, the comparison without tools, tool misreading, early gains and stopping on no change. Licence: arXiv non-exclusive.
-4. Huang et al., "Large Language Models Cannot Self-Correct Reasoning Yet" (2023). https://arxiv.org/abs/2310.01798. Taken: the term intrinsic self-correction, the GPT-4 and GPT-4-Turbo figures, call counts and the weak-prompt finding. Licence: CC BY 4.0.
-5. Kamoi et al., "When Can LLMs Actually Correct Their Own Mistakes?" (2024). https://arxiv.org/abs/2406.01297. Taken: conclusions on when self-correction works, unfair test settings and answers that split into parts. Licence: CC BY 4.0.
-6. Tsui, "Self-Correction Bench" (2025, revised 2026). https://arxiv.org/abs/2507.02778. Taken: the injected-error experiment and its figures. Licence: CC BY 4.0.
-7. Stav et al., "When Does Intrinsic Self-Correction Help?" (2026, preprint). https://arxiv.org/abs/2606.23196. Taken: task-dependent gains and losses. Licence: CC BY 4.0.
-8. Anthropic, "Building effective agents" (2024). https://www.anthropic.com/research/building-effective-agents. Taken: the evaluator-optimizer name and the two signs of fit. Licence: all rights reserved assumed.
-9. Anthropic, "Harness design for long-running application development" (2026). https://www.anthropic.com/research/harness-design-long-running-apps. Taken: lenient grading, acting on the output, the cost comparison, when an evaluator pays off, round counts and uneven progress. Licence: all rights reserved assumed.
-10. Anthropic, Claude Code best practices (undated, live page). https://code.claude.com/docs/en/best-practices. Taken: fresh-context review and over-reporting by reviewers. Licence: all rights reserved assumed.
-11. Google, Agent Development Kit, loop agents (undated). https://adk.dev/agents/workflow-agents/loop-agents/. Taken: the default iteration limit. The page marks these workflow templates as superseded. Licence: Apache-2.0.
-12. Yang, Ryan and Yang, Stanford CS329Z, lecture 6 (2026). https://web.stanford.edu/class/cs329z/slides/lecture06.pdf. Taken: self-reflection moving into model reasoning. Licence: none stated; all rights reserved assumed.

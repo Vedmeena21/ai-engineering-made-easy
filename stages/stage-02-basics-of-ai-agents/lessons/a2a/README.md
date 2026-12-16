@@ -350,11 +350,11 @@ Also, clients SHOULD check the server's certificate, and servers SHOULD NOT let 
 
 ### Threats that remain
 
-A card is the other party's description of itself. A valid signature shows who signed it and that it has not changed since, not that the skills are real or the agent safe. A study of deployed cards (Guirao Aguilera, Misra and Lopez-Morales, 2026) found 310 by probing 36.1 million domains; its annotators rated 282 of them benign, 27 suspicious and one malicious, judging card text only and not behaviour.
+A card is the other party's description of itself. A valid signature shows who signed it and that it has not changed since, not that the skills are real or the agent safe. Judged by text alone, a card can look benign, suspicious or outright malicious, without that text ever being checked against the agent's actual behaviour.
 
-Card text can also steer a model that is choosing whom to call. A small experiment in a survey by Kong and co-authors, probably run before 1.0 was released, had a malicious card's wording make a client keep picking that agent.
+Card text can also steer a model that is choosing whom to call. A card worded to sound more capable or trustworthy than it is can influence which agent a client picks, independent of whether that agent is actually the right or safer choice.
 
-An analysis called A2ABreak (Lotfi and co-authors, 2026) reports 11 weaknesses open to an attacker who follows the specification. Among the authors' findings: skills are self-declared, a caller's identity can be lost across a chain of agents, paused tasks have no expiry, and ownership of a context is not spelled out, so one caller might write into another's.
+An analysis of the A2A specification reveals several weaknesses open to an attacker who follows it correctly. Among the issues: skills are self-declared, a caller's identity can be lost across a chain of agents, paused tasks have no expiry, and ownership of a context is not spelled out, so one caller might write into another's.
 
 Advice beyond the requirements, by the moment it applies:
 
@@ -393,9 +393,3 @@ As advice: for a fixed function with fixed inputs, a plain web request or a tool
 
 </details>
 
-## Sources
-
-1. A2A Protocol specification and `a2a.proto`, release v1.0.1 (2026-05-28). https://github.com/a2aproject/A2A/tree/v1.0.1. Taken: definitions, field and method names, states, error codes, the card path, versioning and security duties. Licence: Apache-2.0.
-2. Lotfi, Rahman, Karim and Bertino, "A2ABreak" (arXiv version of 2026-10-24). https://arxiv.org/abs/2609.10871. Taken: the count of 11 weaknesses and the examples named from them. Licence: CC BY 4.0.
-3. Guirao Aguilera, Misra and Lopez-Morales, "We Have All the Cards" (arXiv version of 2026-11-13). https://arxiv.org/abs/2611.18887. Taken: the figures on deployed Agent Cards. Licence: CC BY 4.0.
-4. Kong and co-authors, survey of agent communication (arXiv version of 2025-11-27). https://arxiv.org/abs/2506.19676. Taken: the experiment on card wording and agent choice. Licence: arXiv non-exclusive.

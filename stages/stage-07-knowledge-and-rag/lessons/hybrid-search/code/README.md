@@ -20,8 +20,7 @@ fused with reciprocal rank fusion (RRF). Standard library only, no API key.
 - Each toy document carries a hand-assigned 3-number "embedding" (made-up
   topic weights), not output from a trained model. `cosine_similarity()` is
   the real formula, using only `math.sqrt` from the standard library.
-- Fusion uses the real canonical RRF formula from the paper that introduced
-  it: `score(d) = sum over ranked lists of 1 / (k + rank)`, with `k = 60`
+- Fusion uses the canonical RRF formula: `score(d) = sum over ranked lists of 1 / (k + rank)`, with `k = 60`
   and ranks starting at 1.
 
 ## The point the toy collection is built to show

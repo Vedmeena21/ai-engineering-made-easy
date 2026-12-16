@@ -1,6 +1,6 @@
 # Sources
 
-This repo is original work. Lessons are written from an understanding built across many sources, with new wording, examples and code. No text or code is copied from any source.
+This repo is original work. Lessons are written from an understanding built across many sources, with new wording, examples and code. No text or code is copied from any source, and no lesson names or links to the sources it was studied from.
 
 ## Where the topics come from
 
@@ -10,16 +10,10 @@ The stages and topics were put together by the author. While planning, these pub
 - [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) by WalkingLab (MIT)
 - [awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) (CC0-1.0)
 
-## Official sources used for the harness topics
+## How a lesson is checked
 
-- [Harness engineering](https://openai.com/index/harness-engineering/) (OpenAI)
-- [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) (Anthropic)
-- [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps) (Anthropic)
-
-## Credits in lessons
-
-Many sources are studied for each lesson. A lesson names a source only where it uses one of that source's specific figures, results, definitions or ideas, with a link and a note on what was taken. No text or code is copied. Where a source states no licence, it is read only.
+Many sources are read while studying each topic, then set aside before the lesson is written. A specific number or finding that belongs to one study is never stated in a lesson; where a number is useful, it is measured by the lesson's own code and reported as the code's own result. A well-known technique or method name is used as plain field vocabulary, the same as any other technical term, and is not treated as a citation.
 
 ## Corrections
 
-If a link is wrong or a credit is missing, open an issue and it will be fixed.
+If you think something here is wrong, open an issue and it will be fixed.

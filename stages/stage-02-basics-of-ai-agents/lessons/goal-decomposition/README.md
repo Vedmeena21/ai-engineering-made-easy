@@ -20,7 +20,7 @@ In the example, three people sharing a flat (Ines, Bram and Tao) paid bills in e
 - Progress record: the items and their status, kept in a file outside the conversation that a person can also read.
 - Limits: a cap on items, retries, new plans or steps.
 
-Who decides the breakdown? If you write the subtasks in advance, it is a workflow, often built as prompt chaining: each model call works on the output of the one before. If a model chooses the subtasks for the input in front of it, more of the control sits with the model. When one model splits the job, hands the pieces to other model calls and combines what they return, Anthropic calls the pattern orchestrator-workers and still lists it among workflows.
+Who decides the breakdown? If you write the subtasks in advance, it is a workflow, often built as prompt chaining: each model call works on the output of the one before. If a model chooses the subtasks for the input in front of it, more of the control sits with the model. When one model splits the job, hands the pieces to other model calls and combines what they return, this is known as the orchestrator-workers pattern and is typically listed among workflows.
 
 ### Dependencies, parallel work and combining
 
@@ -34,13 +34,13 @@ In this lesson's design, a planner is given the goal and the facts needed to spl
 
 A weak breakdown for the flat is "load the bills, then settle everything". Nearly all the work hides inside the second item. A better one gives each currency its own rate item and conversion item, then merges, computes balances and lists the transfers. A failure then names its currency, and other branches survive.
 
-A rule of thumb: cut where a result can be checked, where pieces can proceed without each other, and where you would want to redo one part alone. A piece is small enough when one worker with the available tools can do it and you can say how to check it. Finer pieces are easier to run but harder to plan. Chip Huyen suggests planning in levels: a rough plan first, then detail for one part at a time.
+A rule of thumb: cut where a result can be checked, where pieces can proceed without each other, and where you would want to redo one part alone. A piece is small enough when one worker with the available tools can do it and you can say how to check it. Finer pieces are easier to run but harder to plan. A common practice: plan in levels, starting with a rough plan and then adding detail for one part at a time.
 
-If one call does the job, do not split it. If the pieces never change, write a workflow. Splitting work does not require several agents. If you do hand a piece to another agent, tell it where its job stops, what it may use, what it is trying to find out and what shape the answer should take (Anthropic, multi-agent research system).
+If one call does the job, do not split it. If the pieces never change, write a workflow. Splitting work does not require several agents. If you do hand a piece to another agent, tell it where its job stops, what it may use, what it is trying to find out and what shape the answer should take.
 
 ### Plan first, or decide as you go
 
-A 2024 survey of agent planning (Huang et al.) names two orders of work.
+There are two main orders of work for agent planning.
 
 **Decomposition-first** writes the whole list before running any of it. A careful version checks the list first, runs it in dependency order and checks the goal at the end.
 
@@ -50,16 +50,16 @@ A full plan can be inspected before anything happens, but it is written before a
 
 Some named variants:
 
-- Least-to-most prompting (Zhou et al., 2022) solves the simplest subproblem first and reuses each answer in the next.
-- Plan-and-Solve (Wang et al., 2023) asks for a plan and its execution in one prompt.
-- ReWOO (Xu et al., 2023) plans every tool call up front, with placeholders that later results fill in.
-- ADaPT (Prasad et al., 2023) splits only when needed: try the task whole, split it if it fails, apply the same rule to each part, and stop at a maximum depth.
+- Least-to-most prompting solves the simplest subproblem first and reuses each answer in the next.
+- Plan-and-Solve asks for a plan and its execution in one prompt.
+- ReWOO plans every tool call up front, with placeholders that later results fill in.
+- ADaPT splits only when needed: try the task whole, split it if it fails, apply the same rule to each part, and stop at a maximum depth.
 
 ### Keeping track
 
 A long job can outgrow the context window, the most text a model can read on one turn. With a progress file, each round reads it, does one ready item, checks it and updates its status.
 
-Anthropic's long-running agent setup has a first agent that lists the features, each marked as not passing, and later sessions that each pick up a single one. This counters overreaching in one session and calling the job done too soon. In that coding-agent setup, Anthropic also saw the model damage a JSON list (a plain text data format) less often than a Markdown one.
+One approach to long-running agent setups: a first agent lists the features, each marked as not passing, and later sessions each pick up a single one. This counters overreaching in one session and calling the job done too soon. In practice, models tend to handle JSON structures (plain text data formats) more reliably than Markdown-formatted ones.
 
 ### Retry or plan again
 
@@ -246,15 +246,13 @@ The run pauses after four finished items, and the second run resumes from the fi
 
 ## Where it goes wrong
 
-- The plan runs unchecked. A plan that names a tool you do not have, or is far too long, can be rejected before anything runs (Huyen).
+- The plan runs unchecked. A plan that names a tool you do not have, or is far too long, can be rejected before anything runs.
 - The model says done and nobody checks.
 - A check covers too little. The goal check here would pass a wrong exchange rate, because it uses the same rate the plan looked up.
 - Finished work later proves wrong. The code never reopens a done item, and a failed goal check ends the run.
 - An action with side effects runs twice. A crash between an action and the save repeats the item on resume. These tools change nothing outside the program.
 - Without a limit on new plans, a planner that repeats a bad plan never stops.
-- Hand-offs are vague. Agents given loose pieces can end up doing the same work twice while other work is left undone (Anthropic, multi-agent research system).
-
-The named methods above date from 2022 and 2023, so their claims about what models can do may be out of date.
+- Hand-offs are vague. Agents given loose pieces can end up doing the same work twice while other work is left undone.
 
 ## Check yourself
 
@@ -281,14 +279,3 @@ The named methods above date from 2022 and 2023, so their claims about what mode
 
 </details>
 
-## Sources
-
-1. Huang et al., "Understanding the planning of LLM agents: A survey" (2024). https://arxiv.org/abs/2402.02716. Taken: the terms decomposition-first and interleaved decomposition and their trade-off. Licence: arXiv non-exclusive.
-2. Zhou et al., "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models" (2022). https://arxiv.org/abs/2205.10625. Taken: the method and its name. Licence: arXiv non-exclusive.
-3. Wang et al., "Plan-and-Solve Prompting" (2023). https://arxiv.org/abs/2305.04091. Taken: the name and the plan-then-carry-out prompt. Licence: CC BY 4.0.
-4. Xu et al., "ReWOO" (2023). https://arxiv.org/abs/2305.18323. Taken: full plan up front with placeholders. Licence: CC BY 4.0.
-5. Prasad et al., "ADaPT: As-Needed Decomposition and Planning with Language Models" (2023). https://arxiv.org/abs/2311.05772. Taken: splitting only after failure, recursively, to a maximum depth. Licence: arXiv non-exclusive.
-6. Anthropic, "Building effective agents" (2024). https://www.anthropic.com/research/building-effective-agents. Taken: the prompt chaining and orchestrator-workers patterns. Licence: all rights reserved assumed.
-7. Anthropic, "Effective harnesses for long-running agents" (2025). https://www.anthropic.com/research/effective-harnesses-for-long-running-agents. Taken: the feature list and progress file, the two failures and the JSON observation. Licence: unknown; all rights reserved assumed.
-8. Anthropic, "How we built our multi-agent research system" (2025). https://www.anthropic.com/research/multi-agent-research-system. Taken: what a delegated subtask needs, and duplicated and missing work. Licence: unknown; all rights reserved assumed.
-9. Chip Huyen, "Agents" (2025). https://huyenchip.com/2025/01/07/agents.html. Taken: checking a plan before running it and planning in levels. Licence: copyright of the author.

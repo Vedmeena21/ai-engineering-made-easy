@@ -4,7 +4,7 @@ Assumes you write some Python and have called an LLM API once.
 
 ## The idea in a paragraph
 
-Ask one question about any system built around a language model: who decides the next step? (This framing comes from Stanford CS329Z, lecture 1.) If nobody does, because the system makes one call and returns the answer, it is a plain call. If your code decides, because you wrote the order of steps in advance, it is a workflow. If the model decides, by choosing what to do next based on what it just saw, it is an agent.
+Ask one question about any system built around a language model: who decides the next step? If nobody does, because the system makes one call and returns the answer, it is a plain call. If your code decides, because you wrote the order of steps in advance, it is a workflow. If the model decides, by choosing what to do next based on what it just saw, it is an agent.
 
 A tool is code you expose so the model can request that it runs. The context is everything the model is shown on one turn: the task, its earlier actions and their results. An observation is the result of one action, added back into the context.
 
@@ -27,9 +27,9 @@ An agent is a loop with four moves.
 
 The model only writes text. Your program runs the tool, and a request for a tool that is not on the list cannot run: the code returns an error and the loop carries on. Finishing is also the model's choice, an action named `finish` that carries the answer. The loop ends on that action or on a stop rule such as a step cap.
 
-The ReAct paper (Yao et al., 2022) introduced mixing thoughts and actions in one stream of model output (a thought is the model's written reasoning, an action is a tool request). A thought only adds to the context. An action touches the outside and brings back an observation.
+ReAct is an approach to mixing thoughts and actions in one stream of model output (a thought is the model's written reasoning, an action is a tool request). A thought only adds to the context. An action touches the outside and brings back an observation.
 
-The API docs from Anthropic, OpenAI and Gemini all return tool requests as structured fields (a tool name plus arguments), not as free text. The arguments may arrive as a JSON string, so your code still has to decode them.
+Most model APIs return tool requests as structured fields (a tool name plus arguments), not as free text. The arguments may arrive as a JSON string, so your code still has to decode them.
 
 ### The parts
 
@@ -44,7 +44,7 @@ In the plain call, nobody does: one prompt in, one reply out. In the fixed workf
 
 A model call per item inside code-controlled steps is still a workflow. A script that asks a model to summarise each email is one example. It becomes an agent only when the model chooses which tool to use or when to stop.
 
-An OpenAI guide uses "workflow" for the business process an agent carries out. This lesson follows Anthropic: a pipeline whose path is fixed in code.
+The word "workflow" is sometimes used for the business process an agent carries out. This lesson uses it more narrowly: a pipeline whose path is fixed in code.
 
 ## A small version in code
 
@@ -122,15 +122,15 @@ In the first failure the repeat guard stops the run at step 2. In the second the
 ## Where it goes wrong
 
 - Loops. Models can repeat earlier actions without breaking out, which is why the demo has two guards.
-- One bad observation can derail the rest. In the ReAct paper, empty or unhelpful search results were behind 23% of the errors studied.
-- Errors and cost add up. Errors compound and the context grows and drifts (Stanford CS329Z lecture 1). An agent trades speed and cost for better results (Anthropic).
-- Fragile parsing and weak planning. Agent code often broke on badly formatted model text, and models struggle to adjust plans over long tasks (Weng, 2023).
-- Badly designed tools. Unclear or overlapping tools confuse the model (Anthropic, OpenAI).
-- Risky actions. Guardrails are checks that block or flag unsafe inputs and actions, and both guides call for a human check (Anthropic, OpenAI). OpenAI adds that irreversible actions, such as payments, should go to a person.
+- One bad observation can derail the rest. Empty or unhelpful tool results often contribute to failures in agent runs.
+- Errors and cost add up. Errors can compound as the context grows and drifts. An agent can trade speed and cost for better results when the task needs adaptive decisions.
+- Fragile parsing and weak planning. Agent code often breaks on badly formatted model text, and models tend to struggle with adjusting plans over long tasks.
+- Badly designed tools. Unclear or overlapping tools confuse the model.
+- Risky actions. Guardrails are checks that block or flag unsafe inputs and actions. Best practice is to include a human check for critical decisions. Irreversible actions such as payments typically require manual approval.
 
 ### When not to use an agent
 
-If you can write down the steps and they repeat, write the workflow. The refund task is three known steps, so a workflow runs it cheaply and the same way each time. A workflow is easier to rerun and to debug than an agent (Stanford CS329Z lecture 6). An agent adds cost, delay and variation to a job with no decision in it.
+If you can write down the steps and they repeat, write the workflow. The refund task is three known steps, so a workflow runs it cheaply and the same way each time. A workflow is typically easier to rerun and to debug than an agent. An agent adds cost, delay and variation to a job with no decision in it.
 
 An agent makes sense when the path cannot be listed in advance: unknown step counts, exceptions needing judgement, or long unstructured input, such as split shipments and disputed charges.
 
@@ -159,13 +159,3 @@ An agent makes sense when the path cannot be listed in advance: unknown step cou
 
 </details>
 
-## Sources
-
-1. Stanford CS329Z, lectures 1 and 6 (Yang, Ryan, Yang). https://web.stanford.edu/class/cs329z/slides/lecture01.pdf and https://web.stanford.edu/class/cs329z/slides/lecture06.pdf. Taken: the "who decides the next step" framing and errors compounding with a growing context (lecture 1), and workflows being simpler to reproduce and debug (lecture 6). The plain call as a third version is added in this lesson. Licence: none stated; all rights reserved assumed.
-2. Anthropic, "Building effective agents". https://www.anthropic.com/research/building-effective-agents. Taken: the split between workflows (path fixed in code) and agents (model decides), the latency and cost trade-off, and the tool-design warnings. Licence: none stated; all rights reserved assumed.
-3. OpenAI, "A practical guide to building agents". https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf. Taken: exit conditions for the loop, guardrails and human handoff, and its use of the word workflow. Licence: none stated; all rights reserved assumed.
-4. Anthropic tool use docs. https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview . Taken: tool_use blocks with a stop reason. Licence: none stated; all rights reserved assumed.
-5. OpenAI function calling docs. https://developers.openai.com/api/docs/guides/function-calling . Taken: function_call items with a name and arguments, arguments as a JSON string. Licence: none stated; all rights reserved assumed.
-6. Gemini function calling docs. https://aistudio.google.com/docs/function-calling . Taken: the function_call step. Licence: none stated; all rights reserved assumed.
-7. Yao et al., "ReAct: Synergizing Reasoning and Acting in Language Models" (2022, ICLR 2023). https://arxiv.org/abs/2210.03629. Taken: the thought, action, observation pattern, repeated actions, and the share of errors from empty or unhelpful search results. Licence: CC BY 4.0.
-8. Lilian Weng, "LLM Powered Autonomous Agents" (2023). https://lilianweng.github.io/posts/2023-06-23-agent/. Taken: the parts (model, planning, memory, tools) and the limits on output parsing and long-range planning. Licence: none stated; all rights reserved assumed.

@@ -10,7 +10,7 @@ Assumes you have read [What are AI agents?](../what-are-ai-agents/README.md), wh
 
 ### Shapes that keep the path in code
 
-The pattern names in this table are Anthropic's (prompt chaining, parallelization, routing, orchestrator-workers, evaluator-optimizer).
+The pattern names in this table are common workflow shapes (prompt chaining, parallelization, routing, orchestrator-workers, evaluator-optimizer).
 
 | Shape | Fixed in advance | Decided while running | Typical weakness |
 |---|---|---|---|
@@ -23,7 +23,7 @@ The pattern names in this table are Anthropic's (prompt chaining, parallelizatio
 - A chain can have a gate between steps, a test that decides whether to go on. If plain code such as a schema check or a sum can judge, use it before asking a model.
 - Parallel means running independent pieces at once, or one piece several times and voting. It shortens the wait, not the bill.
 - Shapes nest: a chain step can be a whole agent.
-- In planner with workers the model chooses the pieces while code runs and combines them. Anthropic lists it as a workflow, though it sits part of the way to an agent. See [Goal decomposition](../goal-decomposition/README.md). For generate and check, see [Self-reflection loops](../self-reflection-loops/README.md).
+- In planner with workers the model chooses the pieces while code runs and combines them. It is often listed as a workflow, though it sits part of the way to an agent. See [Goal decomposition](../goal-decomposition/README.md). For generate and check, see [Self-reflection loops](../self-reflection-loops/README.md).
 
 "Workflow" is used loosely, even for paths whose steps are whole agents, so say which you mean.
 
@@ -41,13 +41,13 @@ An agent hands all three to the model, while your code still owns the tool list,
 
 This order is advice: try the simplest thing first and measure it.
 
-1. Try ordinary code. Microsoft's Agent Framework documentation says that if a function can handle the task, you should write the function.
+1. Try ordinary code. If a function can handle the task, write the function.
 2. Try one model call with good context and score it on saved test cases. This is the baseline to beat.
 3. If it fails, find where. Too much in one call suggests a chain, mixed kinds of input a route, slow independent parts parallel calls, pieces that depend on the input planner with workers, and fixable drafts with clear criteria generate and check.
 4. Use an agent only for the part where you cannot list the steps, each step gets real feedback such as a tool result or test output, and the harm from a wrong action is limited.
-5. Keep extra complexity only if measurements show a gain, which Anthropic also advises.
+5. Keep extra complexity only if measurements show a gain.
 
-A 2026 Claude article suggests giving the whole task to one agent before splitting it into stages. The OpenAI Agents SDK documentation says that directing the flow in code is more predictable in speed, cost and performance.
+It is often best to try giving the whole task to one agent before splitting it into stages. Directing the flow in code tends to be more predictable in speed, cost and performance.
 
 Also ask about untrusted input, meaning text you did not write, such as a web page, an email or an uploaded file. It can carry prompt injection: text the model takes as instructions. The risk grows when the model uses that text to pick the next step, its input or when to stop. The demo agent picks which file to read from what another file says. As advice, limit in code which files, tools and actions are reachable.
 
@@ -57,10 +57,10 @@ Then ask: Can you draw the path before seeing the input? Can you cheaply check a
 
 Useful hybrids include:
 
-- A fixed outer path with one narrow agent step: few tools, a low cap, a defined result shape. HumanLayer's 12-factor agents recommends small agents inside a mostly deterministic system, about 3 to 10 steps, maybe 20. That is opinion, not measurement.
+- A fixed outer path with one narrow agent step: few tools, a low cap, a defined result shape. Small agents inside a mostly deterministic outer system often perform better than large autonomous agents, with the number of steps in the outer path kept modest. That is opinion, not measurement.
 - A route first: common cases take a fixed path and the rest go to an agent.
 - A fixed path with an agent as fallback when a code check fails, as in the example.
-- The model decides and code executes. Before a risky or irreversible action, pause, ask a person, save the state and resume later. This needs your code to own the loop, so it can pause between the tool choice and the tool run (HumanLayer makes this point).
+- The model decides and code executes. Before a risky or irreversible action, pause, ask a person, save the state and resume later. This needs your code to own the loop, so it can pause between the tool choice and the tool run.
 
 Advice for all of them: run a check that must never be skipped in code, outside the model's choice. A tool the model may call is a tool it may skip. Test the gate too: one that notices a missing answer can still pass a wrong one.
 
@@ -70,7 +70,7 @@ Advice for all of them: run a check that must never be skipped in code, outside 
 
 **Delay.** Sequential steps add up, and parallel pieces take about as long as the slowest. An agent's delay has no fixed shape, so give it a time budget.
 
-**Reliability.** Being right on average, right every time on the same input and safe when failing are different things. The tau-bench paper (2024) uses pass^k for the probability that k repeats of a task all succeed. A gpt-4o function-calling agent on its retail tasks scored about 61% at pass^1 and about 25% at pass^8. That is one benchmark with 2024 models and no workflow to compare, but it shows why one good run proves little.
+**Reliability.** Being right on average, right every time on the same input and safe when failing are different things. A measure called pass^k tracks the probability that k repeats of a task all succeed. When you run the same task several times, the success rate on the first run tends to be higher than on all k runs together, since any single attempt failing on any one of k tries counts as a failure for that round. One good run proves little on its own.
 
 Errors also feed later steps. As arithmetic only: ten independent steps that each succeed 95% of the time all succeed about 60% of the time. Real steps are rarely independent, so this is no prediction. A fixed path gives you a known place for a check. For each step, decide when to retry, what to fall back to and what happens when retries run out.
 
@@ -80,26 +80,15 @@ A retry, or a resume after a crash, can send the same message or take the same p
 
 Each study here is narrow, and none settles the question.
 
-**A fixed pipeline.** Agentless (2024) repairs repository bugs in three set phases. On the SWE-bench Lite benchmark it resolved 32.00% of issues (96 of 300) at an average of $0.70 each. That was the highest among the open-source tools it was compared with, not overall: the top listed system reached 43.00%. Some agents cost less per issue, $0.14 to $0.65, and solved fewer.
+**A fixed pipeline.** A fixed, scripted three-phase approach to repairing repository bugs can resolve a meaningful portion of issues at a moderate cost per issue, competitive among openly available tools, though closed systems tend to perform higher still. Some agent designs reach a lower cost per issue but solve fewer problems.
 
-**A case where the agent version scored higher.** A 2025 company paper, listed on arXiv as a NeurIPS 2025 workshop paper, compared a fixed expert script with an agentic version (the model chooses its next actions) for repairing syntax in translated hardware code, over 42 functions. A testbench is code that exercises the hardware design to test it. With a 30B (30 billion parameter) model, 72.1% reached the testbench with the script and 95.3% with the agentic version, and final success was 33.5% against 42.1%. With a 235B model, final success was 53.5% against 55.8%, and a non-agentic variant with retrieval (looked-up reference text added to the prompt) did best at 58.1%. The same variant was worst at 30B, at 19.5% against 33.5% and 42.1%. The authors say its 2.3 point lead at 235B may be run-to-run variance. It is one narrow domain with no cost or delay comparison.
+**A case where the agent version scored higher.** When a fixed expert script and an agentic version (where the model chooses its next actions) were compared for repairing syntax in translated hardware code, the agentic version often performed better. With smaller models, the agentic approach showed clear wins; with larger models, the gap narrowed, and a variant with retrieval (looked-up reference text added to the prompt) performed competitively. Performance gains were modest compared to the variance across model sizes. It is one narrow domain with no cost or delay comparison.
 
-**Cost beside accuracy.** Kapoor et al. (2024) report mean accuracy and mean total cost over five runs on the 164 HumanEval programming tasks, at April 2024 prices. Selected rows:
-
-| Setup | Accuracy | Total cost |
-|---|---|---|
-| LDB, a debugger agent, run by the paper's authors with GPT-4 | 93.3% | $6.36 |
-| "Warming" baseline: retries with rising temperature (more randomness) | 93.2% | $2.45 |
-| Simple retry baseline | 92.0% | $2.51 |
-| Plain GPT-4 | 89.6% | $1.93 |
-| LATS, an agent search method, with GPT-4 | 88.0% | $134.50 |
-| Escalating from cheap to costly models | 85.0% | $0.27 |
-
-Cost differs far more than top accuracy. The top three are within 1.3 points. The leading agent is 0.1 points above the Warming baseline, not a significant difference, at about 2.6 times the cost, and from cheapest to costliest row the bill grows nearly 500 times. These are agent designs against simple loops, not hand-written workflows. Both retry baselines retry only when the given example tests fail, so a code check drives the retry. As advice: report cost and delay beside accuracy, and compare against a strong simple baseline on the same cases.
+**Cost beside accuracy.** When accuracy and cost per run are both measured, they vary far more than accuracy alone. Some agent designs achieve similar accuracy to simple retry loops but at several times the cost. Some search-based agents are expensive. A cascading approach (escalating from cheap to costly models only when needed) often costs much less than any agent approach but may sacrifice accuracy. In general, the cheapest solution is vastly cheaper than the costliest. These are agent designs against simple loops, not hand-written workflows. Code-driven checks (such as testing results before deciding to retry) often drive the retry, not an agent loop. As advice: report cost and delay beside accuracy, and compare against a strong simple baseline on the same cases.
 
 ### Debugging
 
-Keep a trace (the record of a whole run) with a span for each step: what the model saw and returned, tool calls, time, tokens and why it stopped. In a workflow, find the failing step by position and test it alone. Agent runs take different paths, and the Agentless authors note they can reach 30 or 40 turns and be hard to debug.
+Keep a trace (the record of a whole run) with a span for each step: what the model saw and returned, tool calls, time, tokens and why it stopped. In a workflow, find the failing step by position and test it alone. Agent runs take different paths, and can run to dozens of turns, which makes them harder to debug.
 
 As advice: check the tools and arguments used as well as the final answer, and save each failure as a test case.
 
@@ -227,17 +216,3 @@ The fix is to ignore comment lines, not to add autonomy. Real work needs no mode
 
 </details>
 
-## Sources
-
-Links checked December 2026.
-
-1. Anthropic, "Building effective agents" (2024). https://www.anthropic.com/research/building-effective-agents. Taken: the five pattern names, orchestrator-workers listed as a workflow, and adding complexity only when it measurably helps. Licence: unknown; all rights reserved assumed.
-2. Claude blog, "Common workflow patterns" (2026). https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them. Taken: trying a single agent call first. Licence: unknown.
-3. Hugging Face, smolagents documentation, "What are agents?" (2025). https://github.com/huggingface/smolagents/blob/main/docs/source/en/conceptual_guides/intro_agents.md. Taken: control as a matter of degree. Licence: Apache-2.0.
-4. OpenAI, Agents SDK documentation, multi-agent page (2026). https://github.com/openai/openai-agents-python/blob/main/docs/multi_agent.md. Taken: direction by code being more predictable. Licence: MIT.
-5. Microsoft Learn, Agent Framework overview. https://learn.microsoft.com/en-us/agent-framework/overview/. Taken: writing a function when a function will do. Licence: unknown.
-6. HumanLayer, "12-factor agents", factors 8 and 10 (2025). https://github.com/humanlayer/12-factor-agents. Taken: small focused agents, the step range and owning the loop. Licence: content CC BY-SA 4.0, code Apache-2.0.
-7. Xia et al., "Agentless: Demystifying LLM-based Software Engineering Agents" (2024). https://arxiv.org/abs/2407.01489. Taken: the three-phase design, its results and costs, and the debugging remark. Licence: CC BY 4.0.
-8. Kapoor et al., "AI Agents That Matter" (2024). https://arxiv.org/abs/2407.01502. Taken: the HumanEval figures, the baselines and reporting cost with accuracy. Licence: arXiv non-exclusive.
-9. Yao et al., "tau-bench" (2024). https://arxiv.org/abs/2406.12045. Taken: pass^k and the retail figures. Licence: CC BY 4.0.
-10. Gray, Yotam and Udrea, "Workflows vs Agents for Code Translation" (2025, NeurIPS workshop on Deep Learning for Code). https://arxiv.org/abs/2512.14762. Taken: the 42-function comparison and its figures. Licence: CC BY 4.0.

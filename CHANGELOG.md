@@ -2,6 +2,11 @@
 
 Dated notes on what changed in the guide. Newest first.
 
+## 2026-12-18
+
+- lessons: remove the Sources section and every citation from all 15 lessons; a borrowed figure is now either measured by the lesson's own code or stated in general terms instead
+- SOURCES.md, README: reworded to describe the no-citation policy instead of a per-lesson credit list
+
 ## 2026-12-17
 
 - README: lead with the published lessons instead of the roadmap; move the roadmap image down to the roadmap section; reword the stats line and banner to count lessons published, not topics planned

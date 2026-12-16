@@ -217,11 +217,11 @@ A model cannot reliably tell your instructions from instructions hidden in text 
 - **Rug pull.** A definition changes after you approved it.
 - **A hostile local server.** It is ordinary code running with your account's rights, unless something else restricts it. The stdio connection is not a security boundary, and a list of allowed folders restrains only a server that chooses to obey it.
 
-Simon Willison's term lethal trifecta names a risky mix in one session: private data the model can read, content an outsider can write, and a channel that can send information out. With all three, injected text can cause a leak, and removing any one breaks that path. So judge the whole session.
+The lethal trifecta describes a risky mix in one session: private data the model can read, content an outsider can write, and a channel that can send information out. With all three, injected text can cause a leak, and removing any one breaks that path. So judge the whole session.
 
 Tools can carry annotations such as `readOnlyHint` and `destructiveHint`. They are the server's claims: a deleting tool can be labelled read-only. The defaults are cautious, so an unlabelled tool is assumed able to make destructive changes.
 
-In tests, poisoned descriptions have worked often. MCPTox (Wang et al., AAAI 2026) reports a highest success rate of 72.8% across 20 agent settings; that is the figure for the most susceptible setting, not an average across them. Shaikh and Montaruli (AISec '26) report 22.9% pooled over their own test matrix, from 0.4% to 49.7% by model. They count success differently, so neither is your risk.
+Poisoned descriptions can work, and results vary widely by agent settings and by model; similar attacks have very different success rates depending on which model you use.
 
 The specification sets duties for tools (MUST is a requirement, SHOULD a strong recommendation):
 
@@ -266,12 +266,3 @@ As advice: for a few functions in one application, plain function calling is sim
 
 </details>
 
-## Sources
-
-1. Model Context Protocol specification, version 2026-07-28, https://modelcontextprotocol.io/specification/2026-07-28, and its changelog, https://modelcontextprotocol.io/specification/2026-07-28/changelog. Taken: the protocol rules, names and codes, and what changed in this version. Licence: project in transition from MIT to Apache-2.0; documentation outside the specification CC BY 4.0.
-2. MCP blog, "2026-07-28" (2026). https://blog.modelcontextprotocol.io/posts/2026-07-28/. Taken: the reason for the stateless design. Licence: unknown.
-3. Hungerford, Morrow and Chang, MCP blog post on tool annotations (2026, written before the current version). https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/. Taken: annotations as hints, their cautious defaults, and judging risk by the session. Licence: unknown.
-4. MCP documentation, local server security. https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security. Taken: no security boundary over stdio, and folder lists restraining only cooperative servers. Licence: CC BY 4.0.
-5. Simon Willison, "The lethal trifecta for AI agents" (2025). https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/. Taken: the term and its three conditions. Licence: unknown; all rights reserved assumed.
-6. Wang et al., "MCPTox" (AAAI 2026; arXiv version of 2026-09-29). https://arxiv.org/abs/2508.14925. Taken: the 72.8% figure and the 20 agent settings. Licence: arXiv non-exclusive.
-7. Shaikh and Montaruli, paper on tool poisoning (AISec '26; arXiv version of 2026-11-09). https://arxiv.org/abs/2611.03555. Taken: the 22.9% and per-model figures, and hashing definitions to detect changes. Licence: arXiv non-exclusive.
