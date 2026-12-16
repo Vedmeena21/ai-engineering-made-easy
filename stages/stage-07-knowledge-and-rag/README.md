@@ -9,7 +9,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | RAG | [Read the lesson](lessons/rag/README.md) |
-| Embedding Models | — |
+| Embedding Models | [Read the lesson](lessons/embedding-models/README.md) |
 | Document Loaders | [Read the lesson](lessons/document-loaders/README.md) |
 | Text Splitters (Chunking) | [Read the lesson](lessons/text-splitters-chunking/README.md) |
 
