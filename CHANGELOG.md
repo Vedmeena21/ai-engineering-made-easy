@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-17
 
+- projects: add Keyword search vs vector search, a real BM25 ranker and a toy vector ranker compared on the same queries, no API key, 19 tests
 - projects: add the first project, Answer with receipts, a RAG system that cites its source and refuses low-confidence answers, no API key, 20 tests
 
 ## 2026-12-10

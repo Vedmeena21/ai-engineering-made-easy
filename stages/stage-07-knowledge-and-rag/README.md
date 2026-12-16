@@ -27,6 +27,6 @@ A topic with a lesson has a link beside it.
 
 **Chunk size test on your own notes.** Pick 20 pages of your own notes or a public manual and split them in three ways: fixed size, by sentence, and by heading. Index each version in the same vector store and write ten questions whose answers you know. Run every question against all three indexes with and without a reranker, and write down which chunk is returned each time. The result is a small table that shows which splitting and which retrieval setting works for that text.
 
-A finished example in this style is in [projects/](../../projects/README.md): [Answer with receipts](../../projects/answer-with-receipts/README.md) runs end to end, cites its source for every answer, and refuses to answer when nothing retrieved is a good match.
+Finished examples in this style are in [projects/](../../projects/README.md): [Answer with receipts](../../projects/answer-with-receipts/README.md) runs end to end, cites its source for every answer, and refuses to answer when nothing retrieved is a good match; [Keyword search vs vector search](../../projects/keyword-vs-vector-search/README.md) runs a real BM25 ranker next to a toy vector ranker on the same queries and reports honestly which one wins.
 
 [Back to all stages](../../README.md)
