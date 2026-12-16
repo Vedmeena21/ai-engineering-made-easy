@@ -2,15 +2,17 @@
 
 ![AI Engineering made Easy: lessons on AI engineering](assets/banner.png)
 
-Free lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. It ends with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
+Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. It ends with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
 
-**Read the lessons:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md), [RAG](stages/stage-07-knowledge-and-rag/lessons/rag/README.md), [Embedding Models](stages/stage-07-knowledge-and-rag/lessons/embedding-models/README.md), [Workflows vs Agents](stages/stage-02-basics-of-ai-agents/lessons/workflows-vs-agents/README.md), [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md), [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md), [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md), [A2A](stages/stage-02-basics-of-ai-agents/lessons/a2a/README.md), [Document Loaders](stages/stage-07-knowledge-and-rag/lessons/document-loaders/README.md), [GraphRAG](stages/stage-07-knowledge-and-rag/lessons/graphrag/README.md), [Query Refinement](stages/stage-07-knowledge-and-rag/lessons/query-refinement/README.md), [Agentic RAG](stages/stage-07-knowledge-and-rag/lessons/agentic-rag/README.md), [Hybrid Search](stages/stage-07-knowledge-and-rag/lessons/hybrid-search/README.md), [Text Splitters](stages/stage-07-knowledge-and-rag/lessons/text-splitters-chunking/README.md) and [Reranking](stages/stage-07-knowledge-and-rag/lessons/reranking/README.md). Each stage page lists its topics, with a link beside every topic that has a lesson.
+<!--stats-->15 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
-**The roadmap: every topic on one page**
+## Read the lessons
 
-![Every stage and every topic](assets/roadmap.png)
+**Basics of AI agents:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md) · [Workflows vs Agents](stages/stage-02-basics-of-ai-agents/lessons/workflows-vs-agents/README.md) · [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md) · [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) · [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md) · [A2A](stages/stage-02-basics-of-ai-agents/lessons/a2a/README.md)
 
-<!--stats-->Topics: 103. Lessons: 15. Last checked: December 2026.<!--/stats-->
+**Knowledge and RAG:** [RAG](stages/stage-07-knowledge-and-rag/lessons/rag/README.md) · [Embedding Models](stages/stage-07-knowledge-and-rag/lessons/embedding-models/README.md) · [Document Loaders](stages/stage-07-knowledge-and-rag/lessons/document-loaders/README.md) · [Text Splitters](stages/stage-07-knowledge-and-rag/lessons/text-splitters-chunking/README.md) · [Query Refinement](stages/stage-07-knowledge-and-rag/lessons/query-refinement/README.md) · [Hybrid Search](stages/stage-07-knowledge-and-rag/lessons/hybrid-search/README.md) · [Reranking](stages/stage-07-knowledge-and-rag/lessons/reranking/README.md) · [Agentic RAG](stages/stage-07-knowledge-and-rag/lessons/agentic-rag/README.md) · [GraphRAG](stages/stage-07-knowledge-and-rag/lessons/graphrag/README.md)
+
+Each stage page lists its topics, with a link beside every topic that has a lesson. Want a finished, runnable example instead of a lesson? See [projects/](projects/README.md).
 
 ## Start here
 
@@ -18,7 +20,6 @@ Free lessons on AI engineering. Each one explains a single idea in plain words, 
 - Already write Python: start at stage 2, then jump to the stage you need.
 - Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
 - Found a mistake or want a topic added: see [CONTRIBUTING.md](CONTRIBUTING.md).
-- Want a finished, runnable example rather than a lesson: see [projects/](projects/README.md).
 
 ## Pick by goal
 
@@ -36,6 +37,10 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | Keep an agent safe | [Protect](stages/stage-10-security-and-governance/README.md#protect) · [Control](stages/stage-10-security-and-governance/README.md#control) · [Harness](stages/stage-05-agent-frameworks-and-harness/README.md#harness) |
 
 ## The roadmap
+
+What's planned, stage by stage. A topic here is a plan, not a finished lesson, until it is linked above.
+
+![Every stage and every topic](assets/roadmap.png)
 
 | # | Stage | What it covers |
 |---|---|---|
