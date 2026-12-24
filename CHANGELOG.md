@@ -2,6 +2,10 @@
 
 Dated notes on what changed in the guide. Newest first.
 
+## 2026-12-24
+
+- lessons: add Prompt Engineering, no API key, 10 tests
+
 ## 2026-12-18
 
 - lessons: remove the Sources section and every citation from all 15 lessons; a borrowed figure is now either measured by the lesson's own code or stated in general terms instead

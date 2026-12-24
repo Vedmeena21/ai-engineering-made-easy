@@ -25,7 +25,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| Prompt Engineering | — |
+| Prompt Engineering | [Prompt Engineering](lessons/prompt-engineering/README.md) |
 | Context Engineering | — |
 | Structured Output | — |
 | System Prompt Design | — |
