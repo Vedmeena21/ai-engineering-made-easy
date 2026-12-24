@@ -4,13 +4,13 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
-<!--stats-->21 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
+<!--stats-->22 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
 ## Read the lessons
 
 **Programming and prompting:** [Prompt Engineering](stages/stage-01-programming-and-prompting/lessons/prompt-engineering/README.md) · [Context Engineering](stages/stage-01-programming-and-prompting/lessons/context-engineering/README.md) · [System Prompt Design](stages/stage-01-programming-and-prompting/lessons/system-prompt-design/README.md) · [Structured Output](stages/stage-01-programming-and-prompting/lessons/structured-output/README.md)
 
-**Scripting and automation:** [API Requests](stages/stage-01-programming-and-prompting/lessons/api-requests/README.md) · [Async Programming](stages/stage-01-programming-and-prompting/lessons/async-programming/README.md)
+**Scripting and automation:** [API Requests](stages/stage-01-programming-and-prompting/lessons/api-requests/README.md) · [Async Programming](stages/stage-01-programming-and-prompting/lessons/async-programming/README.md) · [File Handling](stages/stage-01-programming-and-prompting/lessons/file-handling/README.md)
 
 **Basics of AI agents:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md) · [Workflows vs Agents](stages/stage-02-basics-of-ai-agents/lessons/workflows-vs-agents/README.md) · [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md) · [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) · [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md) · [A2A](stages/stage-02-basics-of-ai-agents/lessons/a2a/README.md)
 

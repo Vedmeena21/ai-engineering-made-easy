@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-24
 
+- lessons: add File Handling, no API key, 12 tests
 - lessons: add Prompt Engineering, no API key, 10 tests
 - lessons: add Context Engineering, no API key, 17 tests
 - lessons: add System Prompt Design, no API key, 16 tests

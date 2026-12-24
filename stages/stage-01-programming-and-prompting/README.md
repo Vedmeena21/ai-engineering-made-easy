@@ -18,7 +18,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | API Requests (HTTP / JSON) | [API Requests (HTTP / JSON)](lessons/api-requests/README.md) |
-| File Handling | — |
+| File Handling | [File Handling](lessons/file-handling/README.md) |
 | Async Programming | [Async Programming](lessons/async-programming/README.md) |
 
 ## Prompting Concepts
