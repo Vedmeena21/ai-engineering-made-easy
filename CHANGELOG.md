@@ -7,6 +7,7 @@ Dated notes on what changed in the guide. Newest first.
 - lessons: add Prompt Engineering, no API key, 10 tests
 - lessons: add Context Engineering, no API key, 17 tests
 - lessons: add System Prompt Design, no API key, 16 tests
+- lessons: add Structured Output, no API key, 28 tests
 
 ## 2026-12-18
 
