@@ -29,7 +29,7 @@ A topic with a lesson has a link beside it.
 | Context Engineering | [Context Engineering](lessons/context-engineering/README.md) |
 | Structured Output | [Structured Output](lessons/structured-output/README.md) |
 | System Prompt Design | [System Prompt Design](lessons/system-prompt-design/README.md) |
-| Self-Critique & Retry Loops | — |
+| Self-Critique & Retry Loops | [Self-Critique & Retry Loops](lessons/self-critique-retry/README.md) |
 
 ## A project to build
 
