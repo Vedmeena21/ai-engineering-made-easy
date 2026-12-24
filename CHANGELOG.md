@@ -5,6 +5,7 @@ Dated notes on what changed in the guide. Newest first.
 ## 2026-12-24
 
 - lessons: add Prompt Engineering, no API key, 10 tests
+- lessons: add Context Engineering, no API key, 17 tests
 
 ## 2026-12-18
 
