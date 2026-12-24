@@ -4,11 +4,7 @@ This repo is original work. Lessons are written from an understanding built acro
 
 ## Where the topics come from
 
-The stages and topics were put together by the author. While planning, these public projects were read as references for which topics matter. Nothing from them is copied here, and their structure, wording and lesson formats are not reused.
-
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) by Rohit Ghumare (MIT)
-- [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) by WalkingLab (MIT)
-- [awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) (CC0-1.0)
+The stages and topics were put together by the author.
 
 ## How a lesson is checked
 
