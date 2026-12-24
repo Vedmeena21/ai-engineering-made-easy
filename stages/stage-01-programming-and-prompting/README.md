@@ -28,7 +28,7 @@ A topic with a lesson has a link beside it.
 | Prompt Engineering | [Prompt Engineering](lessons/prompt-engineering/README.md) |
 | Context Engineering | [Context Engineering](lessons/context-engineering/README.md) |
 | Structured Output | — |
-| System Prompt Design | — |
+| System Prompt Design | [System Prompt Design](lessons/system-prompt-design/README.md) |
 | Self-Critique & Retry Loops | — |
 
 ## A project to build

@@ -4,11 +4,11 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. It ends with the sources it was studied from, so you can go deeper. The text and the code are written fresh for this repo, not copied from those sources.
 
-<!--stats-->17 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
+<!--stats-->18 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
 ## Read the lessons
 
-**Programming and prompting:** [Prompt Engineering](stages/stage-01-programming-and-prompting/lessons/prompt-engineering/README.md) · [Context Engineering](stages/stage-01-programming-and-prompting/lessons/context-engineering/README.md)
+**Programming and prompting:** [Prompt Engineering](stages/stage-01-programming-and-prompting/lessons/prompt-engineering/README.md) · [Context Engineering](stages/stage-01-programming-and-prompting/lessons/context-engineering/README.md) · [System Prompt Design](stages/stage-01-programming-and-prompting/lessons/system-prompt-design/README.md)
 
 **Basics of AI agents:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md) · [Workflows vs Agents](stages/stage-02-basics-of-ai-agents/lessons/workflows-vs-agents/README.md) · [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md) · [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) · [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md) · [A2A](stages/stage-02-basics-of-ai-agents/lessons/a2a/README.md)
 
