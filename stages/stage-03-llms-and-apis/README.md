@@ -19,7 +19,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | Authentication | [Lesson](lessons/authentication/README.md) |
-| Rate Limiting | — |
+| Rate Limiting | [Lesson](lessons/rate-limiting/README.md) |
 | Tool Calling | [Lesson](lessons/tool-calling/README.md) |
 | Structured Outputs | — |
 | Streaming | — |
