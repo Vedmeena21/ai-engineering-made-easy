@@ -22,7 +22,7 @@ A topic with a lesson has a link beside it.
 | Rate Limiting | [Lesson](lessons/rate-limiting/README.md) |
 | Tool Calling | [Lesson](lessons/tool-calling/README.md) |
 | Structured Outputs | — |
-| Streaming | — |
+| Streaming | [Lesson](lessons/streaming/README.md) |
 | Prompt Caching | — |
 
 ## A project to build

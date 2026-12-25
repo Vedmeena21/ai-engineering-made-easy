@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-25
 
+- lessons: add Streaming, no API key, 28 tests
 - lessons: add Rate Limiting, no API key, 28 tests
 - lessons: add Tool Calling, no API key, 17 tests
 - lessons: add Authentication, no API key, 14 tests
