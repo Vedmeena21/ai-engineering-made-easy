@@ -4,7 +4,7 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested (the TypeScript code is not covered by tests), and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
-<!--stats-->39 lessons published. Last checked: December 2026.<!--/stats-->
+<!--stats-->40 lessons published. Last checked: December 2026.<!--/stats-->
 
 ![Start here: foundations, LLM APIs, AI agents, knowledge and RAG](assets/lessons.png)
 
@@ -20,7 +20,7 @@ Original lessons on AI engineering. Each one explains a single idea in plain wor
 
 **LLMs and APIs:** [Authentication](stages/stage-03-llms-and-apis/lessons/authentication/README.md) · [Rate Limiting](stages/stage-03-llms-and-apis/lessons/rate-limiting/README.md) · [Tool Calling](stages/stage-03-llms-and-apis/lessons/tool-calling/README.md) · [Structured Outputs](stages/stage-03-llms-and-apis/lessons/structured-outputs/README.md) · [Streaming](stages/stage-03-llms-and-apis/lessons/streaming/README.md) · [Prompt Caching](stages/stage-03-llms-and-apis/lessons/prompt-caching/README.md) · [Open Source Models](stages/stage-03-llms-and-apis/lessons/open-source-models/README.md) · [Reasoning Models](stages/stage-03-llms-and-apis/lessons/reasoning-models/README.md) · [Claude](stages/stage-03-llms-and-apis/lessons/claude/README.md) · [OpenAI (GPT)](stages/stage-03-llms-and-apis/lessons/openai-gpt/README.md) · [Gemini](stages/stage-03-llms-and-apis/lessons/gemini/README.md)
 
-**Tool use and integration:** [Tool Design and Schemas](stages/stage-04-tool-use-and-integration/lessons/tool-design/README.md)
+**Tool use and integration:** [Tool Design and Schemas](stages/stage-04-tool-use-and-integration/lessons/tool-design/README.md) · [Code Execution (Sandboxed)](stages/stage-04-tool-use-and-integration/lessons/code-execution/README.md)
 
 **Knowledge and RAG:** [RAG](stages/stage-07-knowledge-and-rag/lessons/rag/README.md) · [Embedding Models](stages/stage-07-knowledge-and-rag/lessons/embedding-models/README.md) · [Document Loaders](stages/stage-07-knowledge-and-rag/lessons/document-loaders/README.md) · [Text Splitters](stages/stage-07-knowledge-and-rag/lessons/text-splitters-chunking/README.md) · [Query Refinement](stages/stage-07-knowledge-and-rag/lessons/query-refinement/README.md) · [Hybrid Search](stages/stage-07-knowledge-and-rag/lessons/hybrid-search/README.md) · [Reranking](stages/stage-07-knowledge-and-rag/lessons/reranking/README.md) · [Agentic RAG](stages/stage-07-knowledge-and-rag/lessons/agentic-rag/README.md) · [GraphRAG](stages/stage-07-knowledge-and-rag/lessons/graphrag/README.md)
 

@@ -17,7 +17,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| Code Execution (Sandboxed) | — |
+| Code Execution (Sandboxed) | [Lesson](lessons/code-execution/README.md) |
 | Search & Retrieval | — |
 | Computer Use | — |
 | Web Browsing | — |

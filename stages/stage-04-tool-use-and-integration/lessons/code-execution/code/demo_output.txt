@@ -1,0 +1,11 @@
+normal sum               ok            5050
+a bug                    error         ZeroDivisionError: division by zero
+endless wait             timeout
+endless printing         output_limit  100 characters kept
+sleep, CPU limit 1s      ok            woke
+busy loop, CPU limit 1s  cpu_limit
+file too big             error         OSError: [Errno 27] File too large
+secret in parent         ok            None
+helper process           ok            gone after the run
+NOT a sandbox            ok            read from outside the workspace
+limits refused here: RLIMIT_AS
