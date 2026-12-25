@@ -11,7 +11,7 @@ A topic with a lesson has a link beside it.
 | OpenAI (GPT) | — |
 | Claude | — |
 | Gemini | — |
-| Reasoning Models | — |
+| Reasoning Models | [Lesson](lessons/reasoning-models/README.md) |
 | Open Source (Llama, DeepSeek, Qwen) | [Lesson](lessons/open-source-models/README.md) |
 
 ## API Skills

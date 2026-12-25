@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-25
 
+- lessons: add Reasoning Models, no API key, 15 tests
 - lessons: add Open Source Models, no API key, 13 tests
 - lessons: add Prompt Caching, no API key, 27 tests
 - lessons: add Structured Outputs, no API key, 14 tests

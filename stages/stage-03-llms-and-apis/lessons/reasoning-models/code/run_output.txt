@@ -1,0 +1,25 @@
+SIMULATED: every response and number below is invented by a local fake model.
+It says nothing about real models.
+
+1. Same work, two response shapes
+  inside   {'status': 'answered', 'answer': '1234', 'input': 100, 'thinking': 600, 'visible': 40}  cost=3300
+  separate {'status': 'answered', 'answer': '1234', 'input': 100, 'thinking': 600, 'visible': 40}  cost=3300
+
+2. Retry (the request needs 600 thinking + 40 answer tokens)
+  start=1000 ceiling=4000 limits=[1000] cost=3300 answered
+  start= 200 ceiling=4000 limits=[200, 400, 800] cost=6500 answered
+  start= 620 ceiling=4000 limits=[620, 1240] cost=6500 answered
+  start= 100 ceiling=400 limits=[100, 200, 400] cost=3800 FAILED at ceiling (empty)
+
+3. Pick the cheapest level with pass rate >= 0.85
+  low    pass=0.73 mean_cost=1283 cut_off=0
+  medium pass=0.91 mean_cost=3356 cut_off=0
+  high   pass=0.95 mean_cost=9420 cut_off=0
+  picked: medium
+  medium on 100 separate holdout tasks: pass=0.81
+  high with limit=1500: pass=0.12 cut_off=88 (cut off = fail)
+
+4. Repeat the pick over 500 seeds (bar 0.85)
+  built in true pass rates: {'low': 0.7, 'medium': 0.88, 'high': 0.95}
+   10 tasks: picked low=70 medium=275 high=148 none=7; below the bar in 14.0%
+  200 tasks: picked low=0 medium=455 high=45 none=0; below the bar in 0.0%
