@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-25
 
+- lessons: add the second hosted model lesson, no API key, 14 tests
 - lessons: add the first hosted model lesson, no API key, 25 tests
 - lessons: add Reasoning Models, no API key, 15 tests
 - lessons: add Open Source Models, no API key, 13 tests

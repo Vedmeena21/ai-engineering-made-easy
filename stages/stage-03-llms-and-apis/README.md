@@ -8,7 +8,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| OpenAI (GPT) | — |
+| OpenAI (GPT) | [Lesson](lessons/openai-gpt/README.md) |
 | Claude | [Lesson](lessons/claude/README.md) |
 | Gemini | — |
 | Reasoning Models | [Lesson](lessons/reasoning-models/README.md) |
