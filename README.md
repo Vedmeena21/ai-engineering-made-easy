@@ -2,7 +2,7 @@
 
 ![AI Engineering made Easy: lessons on AI engineering](assets/banner.png)
 
-Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
+Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested (the TypeScript code is not covered by tests), and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
 <!--stats-->27 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
