@@ -10,7 +10,7 @@ A topic with a lesson has a link beside it.
 |---|---|
 | OpenAI (GPT) | [Lesson](lessons/openai-gpt/README.md) |
 | Claude | [Lesson](lessons/claude/README.md) |
-| Gemini | — |
+| Gemini | [Lesson](lessons/gemini/README.md) |
 | Reasoning Models | [Lesson](lessons/reasoning-models/README.md) |
 | Open Source (Llama, DeepSeek, Qwen) | [Lesson](lessons/open-source-models/README.md) |
 

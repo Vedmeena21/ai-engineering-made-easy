@@ -1,0 +1,9 @@
+SIMULATED service, invented data
+plain answer: answer | 'Yes, brakes are serviced.' | billed output tokens: 47
+thinking used the budget: cut_off | 'MAX_TOKENS' | billed output tokens: 800
+cut sentence: cut_off | 'MAX_TOKENS' | billed output tokens: 794
+safety stop: withheld | 'SAFETY' | billed output tokens: 30
+unfamiliar reason: unknown | 'SOMETHING_NEW' | billed output tokens: 12
+prompt blocked: prompt_refused | 'SAFETY' | billed output tokens: 0
+rate limited: retry_later | '429 RESOURCE_EXHAUSTED: slow down' | billed output tokens: 0
+tool call: answer | 'Tuesday 10:00 is free.' | billed output tokens: 101
