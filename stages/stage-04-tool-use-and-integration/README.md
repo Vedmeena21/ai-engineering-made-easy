@@ -8,7 +8,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| Tool Design & Schemas | — |
+| Tool Design & Schemas | [Lesson](lessons/tool-design/README.md) |
 | External API Calling | — |
 | MCP Servers | — |
 | File Reader / Writer | — |
