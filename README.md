@@ -4,7 +4,9 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested (the TypeScript code is not covered by tests), and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
-<!--stats-->31 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
+<!--stats-->31 lessons published. Last checked: December 2026.<!--/stats-->
+
+![Start here: foundations, LLM APIs, AI agents, knowledge and RAG](assets/lessons.png)
 
 ## Read the lessons
 
@@ -24,8 +26,8 @@ Each stage page lists its topics, with a link beside every topic that has a less
 
 ## Start here
 
-- New to AI engineering: the roadmap runs from stage 1 up, and the lessons follow the same order.
-- Already write Python: start at stage 2, then jump to the stage you need.
+- New to AI engineering: begin with the Core column of the [roadmap](#roadmap) and leave the rest for later.
+- Already write Python: start with AI agents, then jump to the area you need.
 - Want to put something online: stages 8, 9 and 10 cover shipping, watching and securing it.
 - Found a mistake or want a topic added: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -44,24 +46,26 @@ A goal, and the groups to go through for it. Every link goes to a group in the s
 | Check that an agent works | [Evaluate](stages/stage-09-monitoring-and-evaluation/README.md#evaluate) · [Observe](stages/stage-09-monitoring-and-evaluation/README.md#observe) |
 | Keep an agent safe | [Protect](stages/stage-10-security-and-governance/README.md#protect) · [Control](stages/stage-10-security-and-governance/README.md#control) · [Harness](stages/stage-05-agent-frameworks-and-harness/README.md#harness) |
 
-## The roadmap
+## Roadmap
 
-What's planned, stage by stage. A topic here is a plan, not a finished lesson, until it is linked above.
+A reference for anyone starting out in AI engineering, not a syllabus to finish. It changes as new things appear and as lessons are added. A topic here is a plan until it has a lesson linked above.
 
-![Every stage and every topic](assets/roadmap.png)
+- **Core:** learn these first.
+- **Good to have:** pick them up when a project needs them.
+- **Optional:** specific tools and narrower topics. Skipping them is fine.
 
-| # | Stage | What it covers |
-|---|---|---|
-| 1 | [Programming and prompting](stages/stage-01-programming-and-prompting/README.md) | The code and the prompts every later stage builds on. |
-| 2 | [Basics of AI agents](stages/stage-02-basics-of-ai-agents/README.md) | What an agent is, how it plans, and how agents talk to tools and to each other. |
-| 3 | [LLMs and APIs](stages/stage-03-llms-and-apis/README.md) | Pick a model and call it through an API. |
-| 4 | [Tool use and integration](stages/stage-04-tool-use-and-integration/README.md) | Give a model tools it can call, then let it run code and browse. |
-| 5 | [Agent frameworks and harness](stages/stage-05-agent-frameworks-and-harness/README.md) | The frameworks to build with, and the harness that keeps an agent on track. |
-| 6 | [Memory management](stages/stage-06-memory-management/README.md) | How an agent remembers: short-term, long-term, and where the data lives. |
-| 7 | [Knowledge and RAG](stages/stage-07-knowledge-and-rag/README.md) | Give an agent your own documents and get useful answers back. |
-| 8 | [Deployment](stages/stage-08-deployment/README.md) | Serve, package and ship an agent. |
-| 9 | [Monitoring and evaluation](stages/stage-09-monitoring-and-evaluation/README.md) | Measure whether the agent works, then watch it in production. |
-| 10 | [Security and governance](stages/stage-10-security-and-governance/README.md) | Keep the agent from being tricked, leaking data or doing too much. |
+| Area | Core | Good to have | Optional |
+|---|---|---|---|
+| [Programming and prompting](stages/stage-01-programming-and-prompting/README.md) | Python, SQL, Shell / Bash, API Requests, Async Programming, Prompt Engineering, Context Engineering, Structured Output, System Prompt Design | File Handling, Self-Critique & Retry Loops | TypeScript |
+| [Basics of AI agents](stages/stage-02-basics-of-ai-agents/README.md) | What are AI Agents?, Workflows vs Agents, Agent Architectures (ReAct, Plan-and-Execute), MCP | Autonomous vs Semi-Autonomous, Goal Decomposition, Self-Reflection Loops, Agent Skills | Task Planning Algorithms, Multi-Agent Collaboration, A2A |
+| [LLMs and APIs](stages/stage-03-llms-and-apis/README.md) | Authentication, Rate Limiting, Tool Calling, Structured Outputs, Streaming, one hosted model (GPT, Claude or Gemini) | Prompt Caching, Reasoning Models | The other hosted models, Open Source (Llama, DeepSeek, Qwen) |
+| [Tool use and integration](stages/stage-04-tool-use-and-integration/README.md) | Tool Design & Schemas, External API Calling, Search & Retrieval | MCP Servers, Code Execution (Sandboxed), File Reader / Writer | Computer Use, Web Browsing |
+| [Agent frameworks and harness](stages/stage-05-agent-frameworks-and-harness/README.md) | Agent Loop, Context & State Management, Tool Permissions & Sandbox, Hooks & Guardrails | Subagents, Instruction Files (AGENTS.md), Checkpoints & Retries, one framework | The other frameworks, n8n, Event-Based Triggers |
+| [Memory management](stages/stage-06-memory-management/README.md) | Short-Term (Sessions & State), Context Compression | Long-Term, one vector store (Pinecone, Qdrant, Chroma or pgvector) | Episodic, the other vector stores |
+| [Knowledge and RAG](stages/stage-07-knowledge-and-rag/README.md) | RAG, Embedding Models, Text Splitters (Chunking), Hybrid Search, Reranking | Document Loaders, Query Refinement, Agentic RAG | GraphRAG |
+| [Deployment](stages/stage-08-deployment/README.md) | API Deployment, Docker, FastAPI / Streamlit / Gradio | CI / CD, Serverless (Cloud Run) | Kubernetes, Agent Hosting (Modal, Replit) |
+| [Monitoring and evaluation](stages/stage-09-monitoring-and-evaluation/README.md) | Eval Datasets & Metrics, Error Analysis, Logging / Tracing, Cost & Latency Tracking | LLM-as-Judge, Trajectory Evals, Human-in-the-Loop Feedback | LangSmith, Langfuse, OpenTelemetry |
+| [Security and governance](stages/stage-10-security-and-governance/README.md) | Prompt Injection Protection, API Key Management, Least-Privilege Tools, Sandboxing | Output Filtering, User Authentication, Data Privacy | RBAC, Red Team Testing |
 
 ## How lessons are written
 
