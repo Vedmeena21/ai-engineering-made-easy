@@ -21,7 +21,7 @@ A topic with a lesson has a link beside it.
 | Authentication | [Lesson](lessons/authentication/README.md) |
 | Rate Limiting | [Lesson](lessons/rate-limiting/README.md) |
 | Tool Calling | [Lesson](lessons/tool-calling/README.md) |
-| Structured Outputs | — |
+| Structured Outputs | [Lesson](lessons/structured-outputs/README.md) |
 | Streaming | [Lesson](lessons/streaming/README.md) |
 | Prompt Caching | — |
 

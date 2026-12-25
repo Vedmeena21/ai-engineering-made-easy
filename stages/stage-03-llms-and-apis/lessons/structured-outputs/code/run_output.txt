@@ -1,0 +1,13 @@
+1. Full schema, strict mode
+   rejected: $.copies: unsupported keyword 'minimum'
+2. Wire schema for copies: {'type': 'integer'}
+3. Normal reply: end_turn {"book_title": "Tide Tables", "copies": 2, "pickup_branch": "north", "needed_by": null}
+4. Cache: first miss, second hit
+5. Refusal: refusal -> ('refused', "asks for a borrower's address")
+6. Truncation, then retry
+   limit 40: truncated {"book_title": "Tide Tables", "copies": 
+   limit 160: ok 
+7. JSON mode: ('invalid', ['$.copies: missing', '$.quantity: unexpected'])
+8. Valid shape: end_turn -> ('invalid', ['$.copies: breaks minimum 1'])
+9. First streamed piece: {"book_title": "Tide Tab
+   does not parse yet

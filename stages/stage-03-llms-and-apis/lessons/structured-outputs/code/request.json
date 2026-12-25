@@ -1,0 +1,14 @@
+{
+  "prompt": "Hold two copies of Tide Tables at north.",
+  "format": {
+    "type": "json_schema",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {"copies": {"type": "integer"}},
+      "required": ["copies"],
+      "additionalProperties": false
+    }
+  },
+  "max_chars": 200
+}
