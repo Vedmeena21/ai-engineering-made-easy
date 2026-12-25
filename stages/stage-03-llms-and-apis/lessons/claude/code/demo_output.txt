@@ -1,0 +1,17 @@
+SIMULATED service, scripted replies
+user: When is the next bus from Library?
+  stop_reason=tool_use -> run_tools  usage={'input_tokens': 50, 'output_tokens': 20}
+  stop_reason=end_turn -> done  usage={'input_tokens': 50, 'output_tokens': 20}
+  result: ('done', 'The next bus leaves at 14:10.')
+  messages sent in last request: 3
+user: And the one after?
+  stop_reason=max_tokens -> retry_bigger  usage={'input_tokens': 50, 'output_tokens': 20}
+  stop_reason=end_turn -> done  usage={'input_tokens': 50, 'output_tokens': 20}
+  result: ('done', 'The one after that is at 14:40.')
+  messages sent in last request: 5
+user: And the third?
+  stop_reason=some_new_reason -> discard  usage={'input_tokens': 50, 'output_tokens': 20}
+  result: ('discard', 'Maybe 15:10')
+  messages sent in last request: 7
+thinking dropped, inside the tool loop: "assistant turn in the active tool loop was changed"
+thinking dropped, finished turn: accepted
