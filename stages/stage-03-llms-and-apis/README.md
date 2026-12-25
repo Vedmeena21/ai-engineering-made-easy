@@ -18,7 +18,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| Authentication | — |
+| Authentication | [Lesson](lessons/authentication/README.md) |
 | Rate Limiting | — |
 | Tool Calling | — |
 | Structured Outputs | — |
