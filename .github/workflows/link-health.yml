@@ -23,7 +23,7 @@ jobs:
           output: lychee-report.md
       - name: Open or update one issue with the result
         if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@v5
+        uses: peter-evans/create-issue-from-file@v6
         with:
           title: Weekly link check found problems
           content-filepath: lychee-report.md
