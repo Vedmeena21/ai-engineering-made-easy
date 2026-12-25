@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-25
 
+- lessons: add Prompt Caching, no API key, 27 tests
 - lessons: add Structured Outputs, no API key, 14 tests
 - README: new banner and lesson tree; the roadmap is now an optional reference marked Core, Good to have and Optional; the planned-topic count and the all-topics image are gone
 - lessons: add Streaming, no API key, 28 tests

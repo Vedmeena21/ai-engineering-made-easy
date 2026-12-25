@@ -23,7 +23,7 @@ A topic with a lesson has a link beside it.
 | Tool Calling | [Lesson](lessons/tool-calling/README.md) |
 | Structured Outputs | [Lesson](lessons/structured-outputs/README.md) |
 | Streaming | [Lesson](lessons/streaming/README.md) |
-| Prompt Caching | — |
+| Prompt Caching | [Lesson](lessons/prompt-caching/README.md) |
 
 ## A project to build
 
