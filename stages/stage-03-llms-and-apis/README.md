@@ -20,7 +20,7 @@ A topic with a lesson has a link beside it.
 |---|---|
 | Authentication | [Lesson](lessons/authentication/README.md) |
 | Rate Limiting | — |
-| Tool Calling | — |
+| Tool Calling | [Lesson](lessons/tool-calling/README.md) |
 | Structured Outputs | — |
 | Streaming | — |
 | Prompt Caching | — |

@@ -4,7 +4,7 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested (the TypeScript code is not covered by tests), and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
-<!--stats-->28 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
+<!--stats-->29 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
 ## Read the lessons
 
@@ -16,7 +16,7 @@ Original lessons on AI engineering. Each one explains a single idea in plain wor
 
 **Basics of AI agents:** [What are AI Agents?](stages/stage-02-basics-of-ai-agents/lessons/what-are-ai-agents/README.md) · [Workflows vs Agents](stages/stage-02-basics-of-ai-agents/lessons/workflows-vs-agents/README.md) · [Goal Decomposition](stages/stage-02-basics-of-ai-agents/lessons/goal-decomposition/README.md) · [Self-Reflection Loops](stages/stage-02-basics-of-ai-agents/lessons/self-reflection-loops/README.md) · [MCP](stages/stage-02-basics-of-ai-agents/lessons/mcp/README.md) · [A2A](stages/stage-02-basics-of-ai-agents/lessons/a2a/README.md)
 
-**LLMs and APIs:** [Authentication](stages/stage-03-llms-and-apis/lessons/authentication/README.md)
+**LLMs and APIs:** [Authentication](stages/stage-03-llms-and-apis/lessons/authentication/README.md) · [Tool Calling](stages/stage-03-llms-and-apis/lessons/tool-calling/README.md)
 
 **Knowledge and RAG:** [RAG](stages/stage-07-knowledge-and-rag/lessons/rag/README.md) · [Embedding Models](stages/stage-07-knowledge-and-rag/lessons/embedding-models/README.md) · [Document Loaders](stages/stage-07-knowledge-and-rag/lessons/document-loaders/README.md) · [Text Splitters](stages/stage-07-knowledge-and-rag/lessons/text-splitters-chunking/README.md) · [Query Refinement](stages/stage-07-knowledge-and-rag/lessons/query-refinement/README.md) · [Hybrid Search](stages/stage-07-knowledge-and-rag/lessons/hybrid-search/README.md) · [Reranking](stages/stage-07-knowledge-and-rag/lessons/reranking/README.md) · [Agentic RAG](stages/stage-07-knowledge-and-rag/lessons/agentic-rag/README.md) · [GraphRAG](stages/stage-07-knowledge-and-rag/lessons/graphrag/README.md)
 
