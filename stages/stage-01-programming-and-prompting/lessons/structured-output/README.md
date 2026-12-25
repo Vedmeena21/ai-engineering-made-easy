@@ -26,7 +26,7 @@ A second route to output a program can act on directly is to give the model a se
 
 Even the strongest shape guarantee only promises the reply is structurally sound: the right keys, the right types, values drawn from an allowed set. It promises nothing about whether a value is correct or sensible. A date can be validly formed and still already have passed when a future date was needed. Catching that is a separate step, usually called validation, sitting on top of whichever shaping mechanism produced the reply.
 
-The guarantee is also scoped to the keys the schema names: it governs which values are legal at each expected key, not whether the model can add a key nobody asked for. A schema listing name, count and status says nothing about a reply that includes those three correctly and tacks on a fourth, such as a debug field the model volunteered on its own. Catching that is a separate check to add, not something the shape guarantee covers.
+Extra keys depend on the settings. By default, a JSON Schema allows keys it does not name, so a schema listing name, count and status still accepts a reply that includes those three correctly and tacks on a fourth, such as a debug field the model volunteered on its own. Setting `additionalProperties` to false forbids that, and some strict modes require it. Where no such rule is enforced, catching the extra key is a separate check to add.
 
 The common pattern is: produce a candidate reply, check it against whatever rule actually matters, and on failure do not discard the reply silently. Go back to the model with the original request plus a plain description of what failed, and ask again. That description is information the model lacked on its first attempt, and a retry that includes it tends to behave differently from a bare repeat.
 
@@ -167,7 +167,7 @@ def validate(raw):
 
 Notice the enum check: an exact match passes outright, a case-insensitive match passes after being corrected to the allowed spelling, and only a value matching nothing fails. That is the casing failure from above, fixed directly instead of left to a shaping guarantee that does not cover it.
 
-Notice also the unexpected-keys check right after it: a reply can have every key SCHEMA names, each with the right type, and still fail here because it carries a key SCHEMA never mentioned. That is the gap the earlier section named: a schema only governs the keys it lists, so an extra field needs its own check, the same way a positive count needs its own check on top of the shape check.
+Notice also the unexpected-keys check right after it: a reply can have every key SCHEMA names, each with the right type, and still fail here because it carries a key SCHEMA never mentioned. That is the gap the earlier section named: a schema that does not forbid extra keys lets them through, so an extra field then needs its own check, the same way a positive count needs its own check on top of the shape check.
 
 Passing this check only proves the reply has the shape SCHEMA describes; it says nothing about whether the values inside that shape make sense. A second, independent function checks one business rule on top of the shape check: count has to be positive. It only runs once the shape check has already passed, since checking whether a value makes sense before checking whether it even parsed would be checking meaning on data that might not be there:
 
