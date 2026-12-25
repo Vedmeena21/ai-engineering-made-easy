@@ -2,6 +2,10 @@
 
 Dated notes on what changed in the guide. Newest first.
 
+## 2026-12-25
+
+- lessons: add TypeScript, no API key, code is TypeScript with no test suite
+
 ## 2026-12-24
 
 - lessons: add Self-Critique & Retry Loops, no API key, 15 tests

@@ -9,7 +9,7 @@ A topic with a lesson has a link beside it.
 | Topic | Lesson |
 |---|---|
 | Python | — |
-| TypeScript | — |
+| TypeScript | [TypeScript](lessons/typescript/README.md) |
 | SQL | — |
 | Shell / Bash | — |
 
