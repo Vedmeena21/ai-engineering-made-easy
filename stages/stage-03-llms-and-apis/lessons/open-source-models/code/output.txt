@@ -1,0 +1,30 @@
+
+Dense model, 1 request (invented shape, estimates)
+  budget: 8.00 GB = 7.45 GiB
+  weights     3.00 GB    2.79 GiB
+  cache       0.81 GB    0.75 GiB
+  headroom    0.76 GB    0.71 GiB (assumed 20%)
+  total       4.57 GB    4.25 GiB
+  verdict: fits
+
+Dense model, 4 requests (invented shape, estimates)
+  budget: 8.00 GB = 7.45 GiB
+  weights     3.00 GB    2.79 GiB
+  cache       3.22 GB    3.00 GiB
+  headroom    1.24 GB    1.16 GiB (assumed 20%)
+  total       7.47 GB    6.95 GiB
+  verdict: fits
+
+Mixture of experts, 1 request (invented shape, estimates)
+  budget: 8.00 GB = 7.45 GiB
+  weights    20.00 GB   18.63 GiB
+  cache       0.81 GB    0.75 GiB
+  headroom    4.16 GB    3.88 GiB (assumed 20%)
+  total      24.97 GB   23.25 GiB
+  verdict: does not fit
+  active weights only would be 3.00 GB (wrong for memory); all weights are 20.00 GB
+
+Rounding toy weights (mean absolute error)
+  8 bits: error 0.0012  integers [127, -59, 10, -123, 46, 78, -18, 3]
+  4 bits: error 0.0300  integers [7, -3, 1, -7, 3, 4, -1, 0]
+  2 bits: error 0.1688  integers [1, 0, 0, -1, 0, 1, 0, 0]

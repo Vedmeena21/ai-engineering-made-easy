@@ -12,7 +12,7 @@ A topic with a lesson has a link beside it.
 | Claude | — |
 | Gemini | — |
 | Reasoning Models | — |
-| Open Source (Llama, DeepSeek, Qwen) | — |
+| Open Source (Llama, DeepSeek, Qwen) | [Lesson](lessons/open-source-models/README.md) |
 
 ## API Skills
 
