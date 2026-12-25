@@ -4,6 +4,7 @@ Dated notes on what changed in the guide. Newest first.
 
 ## 2026-12-25
 
+- lessons: add Python, no API key, 17 tests
 - lessons: add TypeScript, no API key, code is TypeScript with no test suite
 - lessons: add Shell and Bash, no API key, 10 tests
 - lessons: add SQL, no API key, 12 tests

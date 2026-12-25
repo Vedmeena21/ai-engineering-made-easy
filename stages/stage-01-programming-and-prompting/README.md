@@ -8,7 +8,7 @@ A topic with a lesson has a link beside it.
 
 | Topic | Lesson |
 |---|---|
-| Python | — |
+| Python | [Python](lessons/python/README.md) |
 | TypeScript | [TypeScript](lessons/typescript/README.md) |
 | SQL | [SQL](lessons/sql/README.md) |
 | Shell / Bash | [Shell and Bash](lessons/shell-bash/README.md) |

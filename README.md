@@ -4,13 +4,13 @@
 
 Original lessons on AI engineering. Each one explains a single idea in plain words, shows it in small code that is run and tested, and points out where it goes wrong. The text and the code are written fresh for this repo, not copied from any source studied along the way.
 
-<!--stats-->26 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
+<!--stats-->27 lessons published, out of 103 topics planned. Last checked: December 2026.<!--/stats-->
 
 ## Read the lessons
 
 **Programming and prompting:** [Prompt Engineering](stages/stage-01-programming-and-prompting/lessons/prompt-engineering/README.md) · [Context Engineering](stages/stage-01-programming-and-prompting/lessons/context-engineering/README.md) · [System Prompt Design](stages/stage-01-programming-and-prompting/lessons/system-prompt-design/README.md) · [Structured Output](stages/stage-01-programming-and-prompting/lessons/structured-output/README.md) · [Self-Critique & Retry Loops](stages/stage-01-programming-and-prompting/lessons/self-critique-retry/README.md)
 
-**Programming languages:** [TypeScript](stages/stage-01-programming-and-prompting/lessons/typescript/README.md), [Shell and Bash](stages/stage-01-programming-and-prompting/lessons/shell-bash/README.md), [SQL](stages/stage-01-programming-and-prompting/lessons/sql/README.md)
+**Programming languages:** [Python](stages/stage-01-programming-and-prompting/lessons/python/README.md), [TypeScript](stages/stage-01-programming-and-prompting/lessons/typescript/README.md), [Shell and Bash](stages/stage-01-programming-and-prompting/lessons/shell-bash/README.md), [SQL](stages/stage-01-programming-and-prompting/lessons/sql/README.md)
 
 **Scripting and automation:** [API Requests](stages/stage-01-programming-and-prompting/lessons/api-requests/README.md) · [Async Programming](stages/stage-01-programming-and-prompting/lessons/async-programming/README.md) · [File Handling](stages/stage-01-programming-and-prompting/lessons/file-handling/README.md)
 
