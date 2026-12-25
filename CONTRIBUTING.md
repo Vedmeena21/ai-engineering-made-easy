@@ -20,7 +20,7 @@ Open an issue with the form that fits: suggest a topic, report a mistake, or bro
 
 ## Pull requests
 
-Keep one change per pull request and run `python3 scripts/stats.py --check`. A pull request may only change README.md, CHANGELOG.md, SOURCES.md and the stage pages; a check fails anything else.
+Keep one change per pull request and run `python3 scripts/stats.py --check`. A pull request may only change README.md, CHANGELOG.md and the stage pages; a check fails anything else.
 
 ## How suggestions are reviewed
 

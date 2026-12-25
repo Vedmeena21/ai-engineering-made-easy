@@ -65,7 +65,7 @@ What's planned, stage by stage. A topic here is a plan, not a finished lesson, u
 
 A lesson starts with studying many sources on one topic: official documentation, papers, articles, lectures and videos. The understanding that comes out of them is written down first, organised by concept. The lesson is then written from that understanding alone, with new examples and new code that is run before the lesson is published. Nothing is copied from a source, and no lesson names or links to a source. Where a number is useful, the lesson measures it with its own code and reports what that run found. Each lesson is checked before it is published.
 
-This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is studied for the lessons. See [SOURCES.md](SOURCES.md) for where the topics come from.
+This is an independent project. It is not affiliated with any other course or repository, or with the companies and creators whose work is studied for the lessons.
 
 ## License
 
