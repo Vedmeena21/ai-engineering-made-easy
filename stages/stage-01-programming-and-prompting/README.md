@@ -10,7 +10,7 @@ A topic with a lesson has a link beside it.
 |---|---|
 | Python | — |
 | TypeScript | [TypeScript](lessons/typescript/README.md) |
-| SQL | — |
+| SQL | [SQL](lessons/sql/README.md) |
 | Shell / Bash | [Shell and Bash](lessons/shell-bash/README.md) |
 
 ## Scripting & Automation
